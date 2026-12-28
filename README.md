@@ -1,6 +1,6 @@
 # Salman Ismaeel
 
-My 3D portfolio. Scroll to fly between eleven floating worlds, one for each game or site I've made.
+My 3D portfolio. Scroll to fly between twelve floating worlds, one for each game or site I've made.
 
 **Open it: https://salmanoo0.github.io**
 

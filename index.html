@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Salman Ismaeel</title>
-<meta name="description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between eleven floating worlds and open each project.">
+<meta name="description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between twelve floating worlds and open each project.">
 <meta name="theme-color" content="#05060d">
 <meta property="og:title" content="Salman Ismaeel">
-<meta property="og:description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between eleven floating worlds and open each project.">
+<meta property="og:description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between twelve floating worlds and open each project.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://salmanoo0.github.io/">
 <meta property="og:image" content="https://salmanoo0.github.io/preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2305060d'/%3E%3Cpath d='M5 13h22l-5 6-4 1-3 7-3-6-4-2z' fill='%23ffd76a'/%3E%3Ccircle cx='21' cy='8' r='3' fill='%23ff9fe0'/%3E%3C/svg%3E">
-<meta name="claude:search" content="A 3D portfolio website set in space. Visitors scroll to fly between eleven floating islands, one for each website or game: a power yard, a desert wheelie, a submarine at sea, a night crew room above a hotel corridor, a rocket launch pad, a space station falling into a black hole, a basketball arena with a crowd, an observatory, a mountain lake, a galaxy book and a design studio. Each stop has direct buttons to the live site and its code, and a list of every link closes the page. The seven games open an overview screen with pictures, a description and controls. Dark, animated, works on phone and computer.">
+<meta name="claude:search" content="A 3D portfolio website set in space. Visitors scroll to fly between twelve floating islands, one for each website or game: a power yard, a desert wheelie, a submarine at sea, a night crew room above a hotel corridor, a rocket launch pad, a space station falling into a black hole, a basketball arena with a crowd, a small town at night with a prison behind it, an observatory, a mountain lake, a galaxy book and a design studio. Each stop has direct buttons to the live site and its code, and a list of every link closes the page. The eight games open an overview screen with pictures, a description and controls. Dark, animated, works on phone and computer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Syne:wght@700&display=swap">
 <style>
@@ -126,6 +126,7 @@ const SITES=[
 {id:'maxq',c:'#8fd0ff',name:'Max Q',tag:'Windows, download coming soon',file:'Max-Q-Windows.zip',text:'A rocket builder and launch simulator made in Unreal Engine 5, with real numbers. Do the sums, build the rocket, launch it, land it again, and see if you were right.',go:[]},
 {id:'noprogress',c:'#ffb27a',name:'No Progress',tag:'Windows, download coming soon',file:'No-Progress-Windows.zip',text:'Eleven days alone on a white space station, 214 days from Earth. Do the work, climb outside on a rope, stay awake, and watch the clock back home run away from yours.',go:[]},
 {id:'buckets',c:'#c3a0ff',name:'Buckets',tag:'Windows, download coming soon',file:'Buckets-Windows.zip',text:'First person basketball, three against three. Start in the worst team on the street, learn to dunk, and finish in front of a full arena that screams when you score.',go:[]},
+{id:'contact',c:'#ff7d6b',name:'Contact',tag:'Windows, download coming soon',file:'Contact-Windows.zip',text:'You have $60, an old car and empty pockets. Rob houses at night, sell what you find, stay ahead of the police, and break out of prison when you do not. For adults.',go:[]},
 {id:'orbital',c:'#ffcf8a',name:'Orbital',text:'Explore planets, stars, galaxies and black holes, compare them, and try things out in the physics lab.',go:[['Open Orbital','https://space-stuff.netlify.app']]},
 {id:'studyspace',c:'#7be0b8',name:'Studyspace',text:'My semester 1 study guide for math and science, with notes, slides, models you can play with, and practice questions that track what you have mastered.',go:[['Start studying',PG+'study-guide/']]},
 {id:'universe',c:'#ffe3b8',name:'Studyspace Universe',text:'The same idea, rebuilt as a galaxy. Each subject is a galaxy, each lesson is a planet, and right answers light up its moons.',go:[['Enter the universe','https://studyuni-semester-one.netlify.app']]},
@@ -166,7 +167,12 @@ buckets:{lead:'You see it all through your own eyes: the ball in your hands, a d
 pics:['The 360, on the replay camera','The Big Bucket','What happens after a dunk','What you see','The TV camera at the side of the court','The ring screen, right after a basket','Harbour Hall, where the second league plays','The Yard, where you start','Your career, starting with the Rusty Rims','The Champions Cup, one win away'],
 facts:[['Runs on','Windows PC'],['Needs','A graphics card. Too heavy for old laptops'],['Players','One, with computer teammates'],['Made with','Unreal Engine 5'],['Status','Early version']],
 feats:[['Career','Start with the Rusty Rims in the Street League and climb four leagues. Reach the final and better teams call you.'],['Real shots','Every miss has a reason: bad timing, tired legs, a long way out, a hand in your face. After you let go it is only physics.'],['Nine dunks','Two hands, the hammer, a windmill, a 360, a front flip, all the way up to a 720. You need the legs for them first.'],['Get better','Money buys speed, jumping, shooting, stealing, ball handling and stamina.'],['Knockout cups','Eight teams, three rounds. Lose once and you go home.'],['The Big Bucket','A dark arena with a ring screen and a crowd that never sits down. Horns, flames and confetti when you score.'],['TV replays','Your threes and dunks come back from the side of the court, then in slow motion at the rim.'],['Look at the ball','You can only catch what you can see. Shout for it, but turn round.']],
-keys:[['W A S D','Move'],['Shift','Sprint'],['Hold left mouse','Shoot, let go in the green'],['Sprint and click','Dunk'],['Right mouse','Pass'],['F','Call for the ball'],['E','Steal'],['Space','Jump, block'],['V','See the last basket again']]}};
+keys:[['W A S D','Move'],['Shift','Sprint'],['Hold left mouse','Shoot, let go in the green'],['Sprint and click','Dunk'],['Right mouse','Pass'],['F','Call for the ball'],['E','Steal'],['Space','Jump, block'],['V','See the last basket again']]},
+contact:{lead:'A thief game with real weight behind it. Pick a house on a quiet street and be gone before anybody wakes up. If you would rather go in through the front door with a rifle, there are three buildings full of armed men for that.',
+pics:['Your flat, your car, and the street at night','What you took, in your bag and your trunk','Driving out with the lights on','Hollis Motors, when you can afford something faster','The hotel, one of three places to raid','A hotel corridor','The police station','Prison. Priest sells things for cigarettes','Planning your own scene from above'],
+facts:[['Runs on','Windows PC'],['Needs','A graphics card. Too heavy for old laptops'],['Players','One'],['Made with','Unreal Engine 5 and Blender'],['Status','Early version, some things are rough'],['Contains','Blood, gore and shooting. For adults']],
+feats:[['Rob houses','Twelve houses that change with every new life. Pick the lock, search the drawers, and do not wake the people asleep.'],['Everything has a shape','Fit what you take into your pockets, your bag and the trunk of your car. Big things you carry out by hand.'],['Sell it','Take it to the thrift store, then spend the money on lockpicks, a mask, a gun or a better car.'],['The police','Alarms call them, and so do people who wake up. Hide, drive away, or put your hands up.'],['Prison','A timetable, gangs, trading with cigarettes, and a wall that is softer than it looks.'],['Raids','A house, a hotel and a hospital. Pick your guns, your way in and how hard it is.'],['Hands','Punch, kick, grab and throw. Bodies fall with real physics.'],['Make your own','Put people where you want them in the planner, then play it.']],
+keys:[['W A S D','Move or drive'],['F','Use, take, doors, get in the car'],['Tab','Your pockets and bag'],['Mouse buttons','Punch, hold both to grab. With a gun: shoot and aim'],['V','Kick'],['Z','Shout'],['L','Torch or car lights'],['Ctrl','Crouch'],['X','Give up']]}};
 {
 const O=s=>`<button type="button" data-ov="${s.id}">Overview</button>`,A=(l,u)=>`<a href="${u}" target="_blank" rel="noopener">${l}</a>`,m=document.getElementById('main');
 const btn=s=>GAMES[s.id]?(s.go[0]?A(...s.go[0]):'')+O(s)+(s.go[2]?A(...s.go[2]):`<span>${s.tag}</span>`):s.go.map(g=>A(...g)).join('');
@@ -482,6 +488,46 @@ g=>{const k=rock(7,'#241a3d','#33254f','#1f1636'),L=new Kit(),pu='#4b2a8c',ye='#
     crowd(t,up);paint(up>.25?1:0);tex.offset.x=-t*.03;texIn.offset.x=t*.03;rh.material.opacity=.26+up*.3;rh.material.color.set(up>.25?or:'#9a6bff');
     sp.forEach((m,i)=>{m.rotation.set(Math.sin(t*(.5+up*1.6)+i*1.7)*.28,0,Math.cos(t*(.4+up*1.3)+i*2.1)*.3);m.material.opacity=.07+up*.035});
     for(let i=0;i<NC;i++){const[a,b,v,o,de]=cs[i],q=p-2.75-de,on=q>0&&q<4.2;dummy.position.set(a+Math.sin(q*2+o)*.25,on?6-q*v*1.55:-90,b+Math.cos(q*1.7+o)*.2);if(on&&dummy.position.y<.2)dummy.position.y=.2;dummy.rotation.set(q*4+o,o,q*3);dummy.scale.setScalar(on?1:.001);dummy.updateMatrix();cf.setMatrixAt(i,dummy.matrix)}cf.instanceMatrix.needsUpdate=true}},
+// the town at night: somebody carries a bag from a house to his car, the police drive past, and the prison waits behind
+g=>{const k=rock(7,'#2c4a36','#3d3a45','#292733'),L=new Kit(),br='#8f4632',br2='#7a3a2a',wh='#e6e2d8',dk='#1b1d23',st='#6f7680',warm='#ffd48a';
+  // road, kerb, white dashes
+  k.box(12.3,.08,2.6,'#33363d',0,.03,2.2);k.box(12.9,.13,.6,'#9b9a96',0,.05,.6);k.box(11,.13,.45,'#9b9a96',0,.05,3.72);for(let i=0;i<8;i++)k.box(.7,.02,.08,'#e9e6da',-5.2+i*1.5,.08,2.2);
+  // your flat, three floors of brick
+  k.box(3,4.3,2.5,br,-3.7,2.15,-1.35);for(let i=0;i<13;i++)k.box(3.02,.03,2.52,br2,-3.7,.35+i*.31,-1.35);k.box(3.2,.22,2.7,wh,-3.7,4.35,-1.35);k.box(3.04,.16,2.54,wh,-3.7,1.5,-1.35);
+  for(let y=0;y<3;y++)for(let x=0;x<3;x++){if(!y&&x===1)continue;const X=-4.65+x*.95,Y=.85+y*1.4;k.box(.62,.76,.06,wh,X,Y,-.09);((x+y*2)%4===0?L:k).box(.5,.64,.06,(x+y*2)%4===0?warm:'#1d2636',X,Y,-.06);k.box(.5,.04,.08,wh,X,Y,-.05)}k.box(.66,1.2,.08,'#a5673a',-3.7,.65,-.07);
+  // the thrift store
+  k.box(2.5,1.75,2.1,'#b9b3a6',-.55,.88,-1.5);k.box(2.7,.2,2.3,'#8b867c',-.55,1.82,-1.5);k.box(2.4,.42,.12,'#12603f',-.55,1.5,-.42);for(const x of[-1.32,.22])L.box(.78,.8,.06,'#fff0cf',x,.72,-.43);k.box(.5,1.05,.08,'#a5673a',-.55,.55,-.42);for(const x of[-1.32,.22])k.box(.04,.8,.08,wh,x,.72,-.42);
+  const sc=document.createElement('canvas');sc.width=512;sc.height=80;const sx2=sc.getContext('2d');sx2.fillStyle='#12603f';sx2.fillRect(0,0,512,80);sx2.fillStyle='#fff6df';sx2.font='700 50px system-ui,sans-serif';sx2.textAlign='center';sx2.textBaseline='middle';sx2.fillText('SECOND CHANCE',256,43,480);const stx=new T.CanvasTexture(sc);stx.colorSpace=T.SRGBColorSpace;const sg=new T.Mesh(new T.PlaneGeometry(2.3,.36),new T.MeshBasicMaterial({map:stx}));sg.position.set(-.55,1.5,-.35);g.add(sg);
+  // the house he picked tonight
+  k.box(3.3,2,2.4,'#d8cbb0',3.5,1,-1.5);k.add(new T.CylinderGeometry(2.15,2.15,2.8,3),'#4a3338',3.5,2.42,-1.5,PI/2,0,PI,1,1,.44);k.box(.4,1,.4,br,4.5,2.9,-1.9);k.box(.7,1.25,.08,'#5d3a26',3.1,.66,-.28);k.box(1.1,.1,.7,wh,3.1,1.5,-.05);for(const x of[2.62,3.58])k.bar([x,.1,.22],[x,1.5,.22],.035,wh);for(const x of[2.35,4.4])k.box(.72,.72,.06,wh,x,1.05,-.29);k.box(.6,.6,.06,'#1d2636',2.35,1.05,-.26);
+  const win=new T.Mesh(new T.PlaneGeometry(.6,.6),new T.MeshBasicMaterial({color:'#1d2636'}));win.position.set(4.4,1.05,-.22);g.add(win);const wh2=halo(g,'#ffc870',2.2,4.4,1.05,0,0),off=new T.Color('#1d2636'),lit=new T.Color(warm);
+  for(let i=0;i<9;i++)k.box(.05,.5,.05,wh,5.15+.0*i,.28,-2.4+i*.33);k.box(.05,.05,2.8,wh,5.15,.45,-1.1);
+  // prison wall and its tower
+  for(let i=0;i<9;i++){const a=PI*(1.22+.56*i/8);k.box(1.42,2.3,.2,'#6d7078',Math.cos(a)*6.1,1.15,Math.sin(a)*6.1,0,-a-PI/2)}for(const x of[-.5,.5])for(const z of[-.5,.5])k.bar([1.3+x*1.2,0,-4.6+z*1.2],[1.3+x,4.7,-4.6+z],.07,st);k.box(1.5,.12,1.5,st,1.3,4.7,-4.6);k.box(1.2,.5,1.2,'#50555e',1.3,5,-4.6);L.box(1.05,.4,1.05,'#ffe9b0',1.3,5.4,-4.6);k.box(1.6,.14,1.6,dk,1.3,5.7,-4.6);
+  const SB=new T.Group(),bm=new T.Mesh(new T.ConeGeometry(1.1,8,26,1,true),new T.MeshBasicMaterial({color:'#fff2cc',transparent:true,opacity:.1,side:T.DoubleSide,depthWrite:false,blending:T.AdditiveBlending}));bm.geometry.translate(0,-4,0);bm.rotation.x=-1.05;SB.add(bm);SB.position.set(1.3,5.4,-4);g.add(SB);halo(g,'#fff0c0',2,1.3,5.4,-3.95,.7);
+  // street lamps, trees, bins
+  for(const[x,z,s]of[[-5.6,.45,1],[1.35,.45,1],[-2.1,3.8,-1],[4.9,3.7,-1]]){k.bar([x,0,z],[x,2.9,z],.05,'#30343c',.04);k.bar([x,2.9,z],[x,3.05,z+s*.7],.04,'#30343c');L.box(.16,.06,.34,'#fff3cf',x,3.02,z+s*.75);halo(g,'#ffc978',2.8,x,2.9,z+s*.75,.5)}
+  for(const[x,z,s]of[[5.8,-.5,.8],[1.45,-2.2,.75],[-5.9,-1.6,.7],[-4.4,4.5,.6],[3,4.9,.65]]){k.cyl(.08,.11,s*1.7,'#4a3426',x,s*.8,z,0,0,0,7);k.add(new T.DodecahedronGeometry(s),'#24553a',x,s*2,z,rnd(),rnd());k.add(new T.DodecahedronGeometry(s*.7),'#2d6646',x+s*.6,s*1.7,z+.1,rnd(),rnd())}k.box(.34,.6,.34,'#285a45',-1.98,.4,-.1);k.box(.38,.07,.38,dk,-1.98,.72,-.1);
+  k.mesh(g);L.mesh(g,1);
+  // cars, nose towards +x
+  const car=(col,cop)=>{const G=new T.Group(),q=new Kit(),l=new Kit();q.box(2.5,.36,1,col,0,.46,0);q.box(2.52,.1,1.02,dk,0,.32,0);const c=new T.CylinderGeometry(.56,.8,.42,4);c.rotateY(PI/4);q.add(c,'#151b24',-.1,.84,0,0,0,0,1.12,1,.8);q.box(.92,.05,.66,cop?wh:col,-.1,1.06,0);if(cop)q.box(.95,.3,1.03,wh,-.1,.47,0);
+    for(const x of[-.78,.8])for(const z of[-.46,.46]){q.cyl(.24,.24,.18,'#14151a',x,.25,z,PI/2);q.cyl(.12,.12,.2,st,x,.25,z,PI/2)}for(const z of[-.34,.34]){l.box(.05,.13,.22,'#fff3cf',1.25,.5,z);l.box(.05,.12,.24,'#ff3b30',-1.26,.5,z)}q.mesh(G);l.mesh(G,1);g.add(G);return G};
+  const mine=car('#5f8a4a');mine.position.set(-1.5,.07,1.42);mine.rotation.y=PI;const lid=new T.Group(),lk=new Kit();lk.box(.55,.05,.94,'#5f8a4a',-.27,0,0);lk.mesh(lid);lid.position.set(-.68,.665,0);mine.add(lid);
+  const cop=car('#1f3f8a',1),cb=new Kit();cb.box(.16,.1,.7,dk,-.1,1.12,0);cb.mesh(cop);const red=halo(cop,'#ff4038',2.4,-.1,1.25,.28,.5),blu=halo(cop,'#3f7dff',2.4,-.1,1.25,-.28,.5),hl=halo(cop,'#fff0c8',2.2,1.45,.5,0,.6);
+  // the thief: he looks along +z
+  const M=new T.Group(),m=new Kit(),e=new Kit(),cl='#23262e';m.bar([0,.62,0],[0,1.12,.06],.16,cl,.2);m.ball(.15,'#15161b',0,1.4,.08);m.box(.2,.05,.05,'#e0b08a',0,1.42,.2);m.bar([.18,1.1,.05],[.28,.86,.2],.06,cl);m.bar([.28,.86,.2],[.24,.9,.42],.055,cl);m.box(.05,.05,.2,'#0e0f12',.24,.92,.5);e.ball(.035,'#fff6d8',.24,.92,.62);m.mesh(M);e.mesh(M,1);
+  const leg=[-.09,.09].map(x=>{const J=new T.Group(),u=new Kit();u.bar([0,0,0],[0,-.55,0],.08,cl,.06);u.box(.12,.08,.24,'#101116',0,-.58,.05);u.mesh(J);J.position.set(x,.64,0);M.add(J);return J});
+  const sack=new Kit(),SG=new T.Group();sack.ball(.29,'#a08a62',-.12,.98,-.32,1,1.15,.95);sack.cone(.12,.24,'#8d7852',-.12,1.38,-.24,8);sack.bar([-.12,1.36,-.22],[-.2,1.08,.12],.05,cl);sack.mesh(SG);M.add(SG);
+  const tb=new T.Mesh(new T.ConeGeometry(.5,1.9,20,1,true),new T.MeshBasicMaterial({color:'#fff2c4',transparent:true,opacity:.2,side:T.DoubleSide,depthWrite:false,blending:T.AdditiveBlending}));tb.geometry.translate(0,-.95,0);tb.rotation.x=-1.25;tb.position.set(.24,.92,.62);M.add(tb);M.scale.setScalar(1.12);g.add(M);
+  const S0=(a,b,q)=>{q=Math.min(1,Math.max(0,(q-a)/(b-a)));return q*q*(3-2*q)},A=[3.1,-.1],B=[.32,1.3];
+  return t=>{const q=(t+2)%16,go=q<5,back=q>6.6&&q<10.6,w=go?S0(0,5,q):back?1-S0(6.6,10.6,q):q<=6.6?1:0,run=go||back,ph=t*(back?8:5.5);
+    M.visible=q<10.6;M.position.set(A[0]+(B[0]-A[0])*w,.12+(run?Math.abs(Math.sin(ph))*.045:0),A[1]+(B[1]-A[1])*w);const d=Math.atan2(B[0]-A[0],B[1]-A[1]);M.rotation.y=back?d+PI:go?d:-PI/2+(q>6.1?-S0(6.1,6.6,q)*1.2:0);M.rotation.x=run?.1:0;
+    leg[0].rotation.x=run?Math.sin(ph)*.65:0;leg[1].rotation.x=run?-Math.sin(ph)*.65:0;SG.visible=q<5.6;tb.visible=run;lid.rotation.z=-1.15*S0(4,4.8,q)*(1-S0(6.1,6.6,q));
+    // a light goes on upstairs once he is back inside
+    const up=S0(10.9,11.1,q)*(1-S0(15.2,15.6,q));win.material.color.copy(off).lerp(lit,up);wh2.material.opacity=up*.5;
+    // patrol car: slow red and blue, never a flash
+    const p=(q-10.8)/4.6,on=p>0&&p<1,x=-6+p*12;cop.visible=on;if(on){cop.position.set(x,.07,2.85);cop.scale.setScalar(Math.max(.01,Math.min(1,(6-Math.abs(x))*1.3)));const f=.5+.5*Math.sin(t*4);red.material.opacity=.15+.55*f;blu.material.opacity=.7-.55*f}
+    SB.rotation.y=Math.sin(t*.33)*.75;SB.rotation.x=Math.sin(t*.21)*.08}},
 // observatory
 g=>{const k=rock(7,'#8c8792','#5b5663','#45414d'),L=new Kit(),w='#eeeae2';
   for(const[x,z,r]of[[-4.6,2.6,.9],[4.9,-2.6,.8],[-1.2,5.3,.6],[2.1,4.6,.42],[-5,-1.7,.5],[5.4,2.9,.5]]){k.tor(r,.13,'#a39eaa',x,.02,z,PI/2);k.cyl(r*.95,r*.95,.04,'#6c6773',x,.01,z,0,0,0,24)}
@@ -552,7 +598,7 @@ g=>{const k=rock(7,'#2b1a38','#4a2750','#331b3c'),L=new Kit();
 ];
 
 /* ---- space around them ---- */
-const RING=33,isle=WORLDS.map((f,i)=>{const g=new T.Group(),a=i/N*PI*2,b=new T.Group();g.position.set(Math.sin(a)*RING,0,Math.cos(a)*RING);g.rotation.y=a;g.add(b);S.add(g);return{g,b,a,move:f(b),spin:0,v:0,y:Math.sin(i*2.1)*1.2}});
+const RING=35,isle=WORLDS.map((f,i)=>{const g=new T.Group(),a=i/N*PI*2,b=new T.Group();g.position.set(Math.sin(a)*RING,0,Math.cos(a)*RING);g.rotation.y=a;g.add(b);S.add(g);return{g,b,a,move:f(b),spin:0,v:0,y:Math.sin(i*2.1)*1.2}});
 {const c=document.createElement('canvas');c.width=512;c.height=256;const x=c.getContext('2d'),d=x.createImageData(512,256),h=(a,b,e)=>{const s=Math.sin(a*127.1+b*311.7+e*74.7)*43758.5453;return s-Math.floor(s)},f=q=>q*q*(3-2*q),no=(a,b,e)=>{const i=Math.floor(a),j=Math.floor(b),l=Math.floor(e),u=f(a-i),v=f(b-j),w=f(e-l),m=(p,q,s)=>p+(q-p)*s;return m(m(m(h(i,j,l),h(i+1,j,l),u),m(h(i,j+1,l),h(i+1,j+1,l),u),v),m(m(h(i,j,l+1),h(i+1,j,l+1),u),m(h(i,j+1,l+1),h(i+1,j+1,l+1),u),v),w)};
 for(let y=0;y<256;y++)for(let q=0;q<512;q++){const t=q/512*PI*2,p=y/255*PI,X=Math.sin(p)*Math.cos(t)*2.2,Y=Math.cos(p)*3,Z=Math.sin(p)*Math.sin(t)*2.2;let s=0,a=.5,k=1;for(let o=0;o<5;o++){s+=a*no(X*k+9,Y*k+9,Z*k+9);a*=.5;k*=2.1}const n=Math.max(0,(s-.36)*2.5),i=(y*512+q)*4;d.data[i]=d.data[i+1]=d.data[i+2]=Math.min(255,n*n*255);d.data[i+3]=255}x.putImageData(d,0,0);const tx=new T.CanvasTexture(c);tx.wrapS=T.RepeatWrapping;
 var skyM=new T.ShaderMaterial({side:T.BackSide,depthWrite:false,uniforms:{m:{value:tx},a:{value:new T.Color()},b:{value:new T.Color()}},vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'uniform sampler2D m;uniform vec3 a,b;varying vec2 u;void main(){float n=texture2D(m,u).r;vec3 c=a+b*(n*.95+.1*(1.-abs(u.y-.5)*2.));c+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9,78.2)))*43758.5)-.5)/200.;gl_FragColor=vec4(c,1.);}'});
@@ -565,10 +611,10 @@ S.add(new T.HemisphereLight('#dfe6ff','#6a5a78',.62));const core=new T.PointLigh
 const key=new T.DirectionalLight('#fff4e2',1);key.castShadow=true;key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-10,right:10,top:11,bottom:-9,near:2,far:50});key.shadow.bias=-.0006;key.shadow.normalBias=.05;S.add(key,key.target);
 
 /* ---- camera path: stop 0 is the overview, 1..N the worlds, N+1 the overview again ---- */
-const mood=[['#04050c','#2a3566'],['#03131a','#1b7f8a'],['#1b0918','#d2566a'],['#01060a','#14495a'],['#0a0605','#7d3d24'],['#030b18','#3a78b4'],['#050304','#7a4526'],['#0a0416','#5a35b0'],['#050507','#6b5334'],['#03140f','#2b9c80'],['#04051a','#3b54c8'],['#12061a','#b93c94'],['#04050c','#2a3566']].map(m=>m.map(c=>new T.Color(c)));
+const mood=[['#04050c','#2a3566'],['#03131a','#1b7f8a'],['#1b0918','#d2566a'],['#01060a','#14495a'],['#0a0605','#7d3d24'],['#030b18','#3a78b4'],['#050304','#7a4526'],['#0a0416','#5a35b0'],['#05060d','#46577f'],['#050507','#6b5334'],['#03140f','#2b9c80'],['#04051a','#3b54c8'],['#12061a','#b93c94'],['#04050c','#2a3566']].map(m=>m.map(c=>new T.Color(c)));
 let W,H,phone,near,far,dpr=Math.min(devicePixelRatio||1,2);
 const size=()=>{W=cv.clientWidth;H=cv.clientHeight;const vh=innerHeight;phone=W<=820;R.setPixelRatio(dpr);R.setSize(W,H,false);const v=Math.tan(18*PI/180),h=v*W/H;
-  near=Math.max(7.6/(v*(phone?.5:.8)),7.5/(h*(phone?1:.56)));far=phone?Math.max(96,31/h):Math.max(107,45/(h*.62));
+  near=Math.max(7.6/(v*(phone?.5:.8)),7.5/(h*(phone?1:.56)));far=phone?Math.max(100,32.5/h):Math.max(111,47/(h*.62));
   cam.setViewOffset(W,H,phone?0:-W*.17,phone?H*.5-vh*.34:H*.5-vh*.5,W,H)};
 new ResizeObserver(size).observe(cv);size();
 const stop=i=>i<=0?{a:-.55,r:far,h:far*.36,f:0,y:0}:i>N?{a:(N-1)/N*PI*2+.75,r:far,h:far*.5,f:0,y:0}:{a:isle[i-1].a-.2,r:RING+near,h:near*(SITES[i-1].id==='running'?.17:SITES[i-1].id==='crush'?.26:.36)+isle[i-1].y+1,f:RING,y:isle[i-1].y+(SITES[i-1].id==='running'?-.1:SITES[i-1].id==='crush'?.7:2.1)};
