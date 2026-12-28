@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Salman Ismaeel</title>
-<meta name="description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between ten floating worlds and open each project.">
+<meta name="description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between eleven floating worlds and open each project.">
 <meta name="theme-color" content="#05060d">
 <meta property="og:title" content="Salman Ismaeel">
-<meta property="og:description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between ten floating worlds and open each project.">
+<meta property="og:description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between eleven floating worlds and open each project.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://salmanoo0.github.io/">
 <meta property="og:image" content="https://salmanoo0.github.io/preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2305060d'/%3E%3Cpath d='M5 13h22l-5 6-4 1-3 7-3-6-4-2z' fill='%23ffd76a'/%3E%3Ccircle cx='21' cy='8' r='3' fill='%23ff9fe0'/%3E%3C/svg%3E">
-<meta name="claude:search" content="A 3D portfolio website set in space. Visitors scroll to fly between ten floating islands, one for each website or game: a power yard, a desert wheelie, a submarine at sea, a night crew room above a hotel corridor, a rocket launch pad, a space station falling into a black hole, an observatory, a mountain lake, a galaxy book and a design studio. Each stop has direct buttons to the live site and its code, and a list of every link closes the page. The five games open an overview screen with pictures, a description and controls. Dark, animated, works on phone and computer.">
+<meta name="claude:search" content="A 3D portfolio website set in space. Visitors scroll to fly between eleven floating islands, one for each website or game: a power yard, a desert wheelie, a submarine at sea, a night crew room above a hotel corridor, a rocket launch pad, a space station falling into a black hole, a basketball arena with a crowd, an observatory, a mountain lake, a galaxy book and a design studio. Each stop has direct buttons to the live site and its code, and a list of every link closes the page. The seven games open an overview screen with pictures, a description and controls. Dark, animated, works on phone and computer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Syne:wght@700&display=swap">
 <style>
@@ -125,6 +125,7 @@ const SITES=[
 {id:'running',c:'#ff8f5a',name:'Still Running',tag:'Windows, 397 MB',text:'A night crew horror game made in Unreal Engine 5, for one or two players. Take the lift down, keep the machines running until six, and get your tapes back up.',go:[['Download',DL+'Still-Running-Windows.zip']]},
 {id:'maxq',c:'#8fd0ff',name:'Max Q',tag:'Windows, download coming soon',file:'Max-Q-Windows.zip',text:'A rocket builder and launch simulator made in Unreal Engine 5, with real numbers. Do the sums, build the rocket, launch it, land it again, and see if you were right.',go:[]},
 {id:'noprogress',c:'#ffb27a',name:'No Progress',tag:'Windows, download coming soon',file:'No-Progress-Windows.zip',text:'Eleven days alone on a white space station, 214 days from Earth. Do the work, climb outside on a rope, stay awake, and watch the clock back home run away from yours.',go:[]},
+{id:'buckets',c:'#c3a0ff',name:'Buckets',tag:'Windows, download coming soon',file:'Buckets-Windows.zip',text:'First person basketball, three against three. Start in the worst team on the street, learn to dunk, and finish in front of a full arena that screams when you score.',go:[]},
 {id:'orbital',c:'#ffcf8a',name:'Orbital',text:'Explore planets, stars, galaxies and black holes, compare them, and try things out in the physics lab.',go:[['Open Orbital','https://space-stuff.netlify.app']]},
 {id:'studyspace',c:'#7be0b8',name:'Studyspace',text:'A semester 1 study guide with lessons, slides and practice questions that track what you have mastered.',go:[['Start studying','https://studyspace-semester-one.netlify.app']]},
 {id:'universe',c:'#ffe3b8',name:'Studyspace Universe',text:'The same idea, rebuilt as a galaxy. Each subject is a galaxy, each lesson is a planet, and right answers light up its moons.',go:[['Enter the universe','https://studyuni-semester-one.netlify.app']]},
@@ -160,7 +161,12 @@ noprogress:{lead:'You wake up on a station with a turning ring, and everyone els
 pics:['The black hole on day 8','The station, with the ring that turns','Inside, where nothing weighs anything','Outside, holding on by hand','The pilot seat, and the dot on the radar','The suit room','The control room on day 6','Loose things float about','The greenhouse, down on the ring'],
 facts:[['Runs on','Windows PC'],['Players','One, and you are alone'],['Made with','Unreal Engine 5 and Blender'],['Status','Early version'],['Contains','Unsettling moments and ways to die']],
 feats:[['Your hands do the moving','Nothing weighs anything up here. Grab walls, edges and machines with your left and right hand, swing, and let go to throw yourself.'],['Go outside','Put on the suit, let the air out and hook your rope. If you are not tied on and you let go, you drift.'],['The ring','It turns, and that is where the weight comes from. Hold on and it takes you with it.'],['Real black hole','Light bends round it, and an hour near it can be years on Earth. The clock shows both dates.'],['Things go wrong','Space junk, air leaks, storms from the sun. Steer the ship by hand, find the hole, and cover it with anything flat.'],['Stay awake','Coffee helps for a while. After that your eyes close by themselves and the screens start to lie.'],['A hundred things to touch','Tablets, tools, plants, a treadmill, a camcorder that saves real videos.'],['One choice','On day 8 you can still leave, if you have kept enough fuel.']],
-keys:[['Mouse buttons','Left and right hand'],['W A S D','Pull yourself along, or walk'],['E','Use'],['F','Hook the rope'],['C','Camcorder'],['Tab','The day\'s work'],['+ and -','Wider or narrower view']]}};
+keys:[['Mouse buttons','Left and right hand'],['W A S D','Pull yourself along, or walk'],['E','Use'],['F','Hook the rope'],['C','Camcorder'],['Tab','The day\'s work'],['+ and -','Wider or narrower view']]},
+buckets:{lead:'You see it all through your own eyes: the ball in your hands, a defender in your face, and a hoop you have to look at to hit. Climb from a street court to the biggest arena there is, one match at a time.',
+pics:['The 360, on the replay camera','The Big Bucket','What happens after a dunk','What you see','The TV camera at the side of the court','The ring screen, right after a basket','Harbour Hall, where the second league plays','The Yard, where you start','Your career, starting with the Rusty Rims','The Champions Cup, one win away'],
+facts:[['Runs on','Windows PC'],['Needs','A graphics card. Too heavy for old laptops'],['Players','One, with computer teammates'],['Made with','Unreal Engine 5'],['Status','Early version']],
+feats:[['Career','Start with the Rusty Rims in the Street League and climb four leagues. Reach the final and better teams call you.'],['Real shots','Every miss has a reason: bad timing, tired legs, a long way out, a hand in your face. After you let go it is only physics.'],['Nine dunks','Two hands, the hammer, a windmill, a 360, a front flip, all the way up to a 720. You need the legs for them first.'],['Get better','Money buys speed, jumping, shooting, stealing, ball handling and stamina.'],['Knockout cups','Eight teams, three rounds. Lose once and you go home.'],['The Big Bucket','A dark arena with a ring screen and a crowd that never sits down. Horns, flames and confetti when you score.'],['TV replays','Your threes and dunks come back from the side of the court, then in slow motion at the rim.'],['Look at the ball','You can only catch what you can see. Shout for it, but turn round.']],
+keys:[['W A S D','Move'],['Shift','Sprint'],['Hold left mouse','Shoot, let go in the green'],['Sprint and click','Dunk'],['Right mouse','Pass'],['F','Call for the ball'],['E','Steal'],['Space','Jump, block'],['V','See the last basket again']]}};
 {
 const O=s=>`<button type="button" data-ov="${s.id}">Overview</button>`,A=(l,u)=>`<a href="${u}" target="_blank" rel="noopener">${l}</a>`,m=document.getElementById('main');
 const btn=s=>GAMES[s.id]?(s.go[0]?A(...s.go[0]):'')+O(s)+(s.go[2]?A(...s.go[2]):`<span>${s.tag}</span>`):s.go.map(g=>A(...g)).join('');
@@ -422,6 +428,60 @@ g=>{const k=rock(4.6,'#3d3f4a','#2f313b','#22242c'),L=new Kit(),wh='#eef1f2',gr=
   const a=V(0,0,0),b=V(0,0,0);
   return t=>{Rg.rotation.x=t*.42;St.position.y=4.3+Math.sin(t*.4)*.09;d1.rotation.z=t*.35;ph.lookAt(g.localToWorld(V(0,3,30)));A.position.set(-3.35+Math.sin(t*.23)*.35,2.35+Math.sin(t*.31)*.3,3.1+Math.cos(t*.19)*.3);A.rotation.set(Math.sin(t*.17)*.7,t*.13,Math.sin(t*.21)*.6);
     St.updateMatrix();a.set(-4.2,-.35,.2).applyMatrix4(St.matrix);b.copy(A.position);for(let i=0;i<rn;i++){const q=i/(rn-1),s=Math.sin(q*PI);rp.setXYZ(i,a.x+(b.x-a.x)*q+Math.sin(q*9+t*.5)*.16*s,a.y+(b.y-a.y)*q-.35*s+Math.sin(q*7+t*.4)*.1*s,a.z+(b.z-a.z)*q+Math.cos(q*8+t*.3)*.18*s)}rp.needsUpdate=true;dust(t)}},
+// the big arena: a dunk every few seconds, a crowd that gets up for it, and the ring screen overhead
+g=>{const k=rock(7,'#241a3d','#33254f','#1f1636'),L=new Kit(),pu='#4b2a8c',ye='#ffc53d',or='#ff7a35',wd='#e2ad68',wh='#f6f3ff',dk='#17112a',skin=['#8a5636','#c98d62','#e8bd94','#5e3a26'];
+  // floor: planks, purple paint, white lines
+  const Z=1.75;k.box(9.6,.12,5.7,pu,0,.05,Z);for(let i=0;i<18;i++)k.box(.485,.05,4.9,i%3?wd:'#d89f58',-4.13+i*.486,.12,Z);
+  k.box(2.1,.02,2,pu,3.2,.155,Z);const ln=(w,d,x,z)=>k.box(w,.02,d,wh,x,.165,z);ln(8.75,.05,0,Z-2.42);ln(8.75,.05,0,Z+2.42);ln(.05,4.85,-4.36,Z);ln(.05,4.85,4.36,Z);ln(.05,4.85,-1.1,Z);ln(.05,2,2.15,Z);ln(2.1,.05,3.2,Z-1);ln(2.1,.05,3.2,Z+1);
+  k.add(new T.TorusGeometry(.85,.03,6,40),wh,-1.1,.165,Z,PI/2);k.add(new T.CircleGeometry(.6,28),or,-1.1,.17,Z,-PI/2);k.add(new T.TorusGeometry(2.2,.03,6,40,PI),wh,3.75,.165,Z,PI/2,0,PI/2);
+  // stands: five steps round the back, with glowing boards in front
+  const arc=(r,h,d,col,y,kit=k)=>{const n=26;for(let i=0;i<n;i++){const a=PI*(1.13+.74*(i+.5)/n);kit.box(PI*.74*r/n+.05,h,d,col,Math.cos(a)*r,y,Math.sin(a)*r,0,-a-PI/2)}};
+  for(let j=0;j<5;j++)arc(4.75+j*.5,.5+j*.46,.52,j%2?'#2c2148':'#352857',.25+j*.23);arc(7,3.1,.12,dk,1.55);arc(6.92,.14,.16,ye,3.12,L);
+  for(let i=0;i<13;i++){const a=PI*(1.13+.74*(i+.5)/13);L.box(.8,.42,.06,['#ff5fa8','#39d5e8',ye,or][i%4],Math.cos(a)*4.44,.36,Math.sin(a)*4.44,0,-a-PI/2)}
+  // the hoop
+  const X=3.2,Y=2.95;k.box(.9,.5,.8,pu,5.15,.4,Z);k.bar([5.2,.5,Z],[4.95,2.9,Z],.14,pu,.11);k.bar([4.95,2.9,Z],[3.8,3.3,Z],.09,pu);k.box(.08,1.15,1.75,wh,3.72,3.42,Z);for(const[h,d,y,z]of[[.05,.66,3.62,0],[.05,.66,3.17,0],[.48,.05,3.39,-.31],[.48,.05,3.39,.31]])k.box(.03,h,d,or,3.67,y,Z+z);k.box(.2,.08,.16,'#e8502a',3.58,Y,Z);k.tor(.36,.035,'#ff5a26',X,Y,Z,PI/2);
+  const net=new Kit(),NG=new T.Group();for(let i=0;i<12;i++){const a=i*PI/6,b=a+PI/6,c=a+PI/3;net.bar([Math.cos(a)*.35,0,Math.sin(a)*.35],[Math.cos(b)*.26,-.3,Math.sin(b)*.26],.012,wh,.012,4);net.bar([Math.cos(b)*.35,0,Math.sin(b)*.35],[Math.cos(a)*.26,-.3,Math.sin(a)*.26],.012,wh,.012,4);net.bar([Math.cos(a)*.26,-.3,Math.sin(a)*.26],[Math.cos(b)*.2,-.6,Math.sin(b)*.2],.012,wh,.012,4);net.bar([Math.cos(b)*.26,-.3,Math.sin(b)*.26],[Math.cos(a)*.2,-.6,Math.sin(a)*.2],.012,wh,.012,4)}net.mesh(NG);NG.position.set(X,Y,Z);g.add(NG);
+  // the ring screen, readable from outside and from inside
+  const cv2=document.createElement('canvas');cv2.width=2048;cv2.height=128;const c2=cv2.getContext('2d'),tex=new T.CanvasTexture(cv2);tex.wrapS=T.RepeatWrapping;tex.colorSpace=T.SRGBColorSpace;const texIn=new T.CanvasTexture(cv2);texIn.wrapS=T.RepeatWrapping;texIn.repeat.x=-1;texIn.colorSpace=T.SRGBColorSpace;
+  let face=-1;const paint=m=>{if(m===face)return;face=m;const w=m?['SLAM DUNK','MAKE SOME NOISE']:['BUCKETS','THE BIG BUCKET'];for(let i=0;i<4;i++){c2.fillStyle=m?(i%2?'#ffc53d':'#ff5a26'):(i%2?'#4b2a8c':'#23153f');c2.fillRect(i*512,0,512,128);c2.fillStyle=m?'#1b1030':(i%2?'#ffc53d':'#f6f3ff');c2.font='800 '+(i%2?50:78)+'px Syne,system-ui,sans-serif';c2.textAlign='center';c2.textBaseline='middle';c2.fillText(w[i%2],i*512+256,68,480)}tex.needsUpdate=texIn.needsUpdate=true};paint(0);document.fonts?.ready.then(()=>{const m=face;face=-1;paint(Math.max(0,m))});
+  const RG=new T.CylinderGeometry(3.5,3.3,1.15,64,1,true),RS=new T.Group();RS.add(new T.Mesh(RG,new T.MeshBasicMaterial({map:tex})),new T.Mesh(RG,new T.MeshBasicMaterial({map:texIn,side:T.BackSide})));const rm=new Kit();for(const[r,y]of[[3.52,.6],[3.32,-.6]])rm.add(new T.TorusGeometry(r,.07,8,64),dk,0,y,0,PI/2);rm.mesh(RS);RS.scale.set(1.28,1,.86);RS.position.set(0,6.3,.4);g.add(RS);const rh=halo(g,'#9a6bff',13,0,6.2,-1,.3);
+  // spotlights
+  const sp=[-2.6,-.9,.9,2.6].map((x,i)=>{const m=new T.Mesh(new T.ConeGeometry(1.25,6,24,1,true),new T.MeshBasicMaterial({color:i%2?'#ffe6b0':'#c9b2ff',transparent:true,opacity:.09,side:T.DoubleSide,depthWrite:false,blending:T.AdditiveBlending}));m.geometry.translate(0,-3,0);m.position.set(x,6,.6);g.add(m);return m});
+  // a television camera on the near side
+  k.bar([-3.5,.1,5.35],[-3.35,1.05,5.2],.04,dk);k.bar([-3.1,.1,5.45],[-3.35,1.05,5.2],.04,dk);k.bar([-3.3,.1,4.85],[-3.35,1.05,5.2],.04,dk);k.box(.36,.36,.66,'#3a3350',-3.3,1.25,5.15,-.05,-.75);k.cyl(.13,.16,.3,dk,-2.98,1.27,4.84,PI/2,0,.75);L.ball(.055,'#ff3a2a',-3.42,1.5,5.2);
+  k.mesh(g);L.mesh(g,1);
+  // the crowd
+  const pe=[];for(let j=0;j<5;j++){const r=4.72+j*.5,n=20+j*3;for(let i=0;i<n;i++)if(rnd()>.07){const a=PI*(1.14+.72*(i+.5)/n);pe.push([Math.cos(a)*r,.52+j*.46,Math.sin(a)*r,-a-PI/2,rnd()*7,rr(.85,1.1)])}}
+  const LM=()=>new T.MeshLambertMaterial(),im=(ge,n)=>{const m=new T.InstancedMesh(ge,LM(),n);m.frustumCulled=false;g.add(m);return m},bo=im(new T.BoxGeometry(.24,.4,.17),pe.length),he=im(new T.SphereGeometry(.105,10,8),pe.length),ar=im(new T.BoxGeometry(.06,.36,.06),pe.length*2),co=new T.Color();
+  pe.forEach((q,i)=>{co.set([pu,'#7a4fd0',ye,or,wh,'#7a4fd0','#39b8c8'][Math.floor(rnd()*7)]);bo.setColorAt(i,co);ar.setColorAt(i*2,co);ar.setColorAt(i*2+1,co);co.set(skin[i%4]);he.setColorAt(i,co)});
+  const crowd=(t,up)=>{pe.forEach(([x,y,z,ry,o,s],i)=>{const j=up*Math.abs(Math.sin(t*7+o))*.24+Math.abs(Math.sin(t*1.6+o))*.025,li=up>.3?2.9:.35;dummy.scale.setScalar(s);dummy.rotation.set(0,ry,0);dummy.position.set(x,y+.2+j,z);dummy.updateMatrix();bo.setMatrixAt(i,dummy.matrix);dummy.position.y+=.32*s;dummy.updateMatrix();he.setMatrixAt(i,dummy.matrix);for(const e of[0,1]){const w=e*2-1;dummy.position.set(x+Math.cos(ry)*w*.16*s,y+.22+j+(up>.3?.26:0),z-Math.sin(ry)*w*.16*s);dummy.rotation.set(0,ry,w*(PI-li)*(up>.3?-1:0)+w*.15);dummy.updateMatrix();ar.setMatrixAt(i*2+e,dummy.matrix)}});for(const m of[bo,he,ar])m.instanceMatrix.needsUpdate=true};
+  // players: they look along +x, and arms and legs swing from the joint
+  const man=(shirt,sk,s=1)=>{const G=new T.Group(),q=new Kit(),R1={};q.box(.3,.52,.46,shirt,0,1.12,0);q.box(.3,.26,.44,shirt,0,.8,0);q.box(.02,.24,.2,wh,.16,1.16,0);q.cyl(.07,.08,.12,sk,0,1.43,0);q.ball(.15,sk,.01,1.6,0,1,1.15,1);q.ball(.155,'#1b1424',-.025,1.655,0,1,.95,1.02);q.mesh(G);
+    const limb=(n,x,y,z,f)=>{const J=new T.Group(),u=new Kit();f(u);u.mesh(J);J.position.set(x,y,z);G.add(J);R1[n]=J};
+    for(const[n,z]of[['al',-.3],['ar',.3]])limb(n,0,1.33,z,u=>{u.bar([0,0,0],[.02,-.3,0],.075,sk,.06);u.bar([.02,-.3,0],[.1,-.6,0],.058,sk,.045);u.ball(.065,sk,.11,-.66,0)});
+    for(const[n,z]of[['ll',-.13],['lr',.13]])limb(n,0,.72,z,u=>{u.bar([0,0,0],[.03,-.33,0],.11,shirt,.1);u.bar([.03,-.3,0],[0,-.6,0],.07,sk,.055);u.box(.26,.1,.13,wh,.05,-.66,0)});
+    G.scale.setScalar(s);g.add(G);return{G,...R1}};
+  const me=man(or,skin[1],1.12),d1=man('#39b8c8',skin[0],1.1),d2=man('#39b8c8',skin[3],1.14),mt=man(or,skin[3],1.1);
+  const Bk=new Kit(),ball=new T.Group();Bk.ball(.17,'#f08a2c',0,0,0);for(const r of[[0,0],[PI/2,0],[0,PI/2]])Bk.tor(.171,.009,'#2a1710',0,0,0,r[0],r[1],0,24);Bk.mesh(ball);g.add(ball);
+  // confetti
+  const NC=150,cf=im(new T.BoxGeometry(.1,.015,.07),NC),cs=Array.from({length:NC},(_,i)=>{co.set([ye,or,'#ff5fa8','#39d5e8',wh][i%5]);cf.setColorAt(i,co);return[rr(-4.2,4.2),rr(-1,4),rr(.5,1.1),rnd()*7,rr(0,.9)]});
+  const S0=(a,b,q)=>{q=Math.min(1,Math.max(0,(q-a)/(b-a)));return q*q*(3-2*q)},T0=7;
+  return t=>{const p=t%T0,run=p<1.9?1:p>4&&p<6.4?1:0,ph=t*9.5;
+    // the dunk: run up, take off, hang, drop, jog back
+    let x,y=0,ry=0,tilt=0;if(p<1.9)x=-3.7+(p/1.9)*5;else if(p<2.7){const q=(p-1.9)/.8;x=1.3+q*1.42;y=1.5*Math.sin(q*PI*.5)}else if(p<3.3){x=2.72;y=1.5;tilt=Math.sin((p-2.7)*9)*.12}else if(p<3.65){x=2.72;y=1.5*(1-((p-3.3)/.35)**2)}else if(p<4)x=2.72;else if(p<6.4)x=2.72-(p-4)/2.4*6.42;else x=-3.7;
+    if(p>=3.7&&p<6.4)ry=PI*S0(3.7,4.05,p);else if(p>=6.4)ry=PI*(1-S0(6.4,6.9,p));
+    me.G.position.set(x,.17+y+(run?Math.abs(Math.sin(ph))*.07:0),Z+(p>4?Math.sin(Math.min(1,(p-4)/2.4)*PI)*.5:0));me.G.rotation.set(0,ry,p<1.9?-.14:tilt);
+    const w=run?Math.sin(ph)*.95:0,air=S0(1.85,2.1,p)*(1-S0(3.3,3.6,p));me.ll.rotation.z=w*(1-air)+air*.9;me.lr.rotation.z=-w*(1-air)-air*.5;const hang=S0(1.95,2.3,p)*(1-S0(3.25,3.5,p));me.al.rotation.z=-w*.7*(1-hang)+hang*2.55;me.ar.rotation.z=(p<1.9?.75+Math.sin(ph)*.25:w*.7)*(1-hang)+hang*2.7+(p>4.1&&p<6.4?2.3:0);
+    // the ball
+    if(p<1.9){const q=Math.abs(Math.sin(t*6));ball.position.set(x+.42,.34+q*.72,Z+.34)}else if(p<2.7){const q=S0(1.9,2.3,p);ball.position.set(((a,b,q)=>a+(b-a)*q)(x+.42,x+.5,q),((a,b,q)=>a+(b-a)*q)(.95,.17+y+2.28,q),((a,b,q)=>a+(b-a)*q)(Z+.34,Z,q))}else if(p<3.15){const q=(p-2.7)/.45;ball.position.set(X,3.05-2.71*q*q,Z)}else if(p<4){const q=(p-3.15)/.85;ball.position.set(X-q*.4,.34+Math.abs(Math.sin(q*PI*2))*1.1*(1-q*.6),Z+q*.7)}else if(p<6.4){const q=(p-4)/2.4;ball.position.set(2.8-q*6.1,.34+Math.abs(Math.sin(q*PI*4))*.75*(1-q*.4),Z+.7-q*.36)}else ball.position.set(-3.28,.34+Math.abs(Math.sin(t*6))*.72*S0(6.4,6.7,p),Z+.34);ball.rotation.z=-t*5;
+    const nq=p>2.7&&p<3.6?Math.sin((p-2.7)*18)*Math.exp(-(p-2.7)*4):0;NG.scale.set(1-nq*.25,1+nq*.35,1-nq*.25);
+    // the others
+    const j1=S0(2.05,2.3,p)*(1-S0(2.5,2.85,p));d1.G.position.set(1.95,.17+j1*.75,Z-.62);d1.G.rotation.y=PI*.86;d1.al.rotation.z=2.2+j1*.6;d1.ar.rotation.z=1.7+j1*1.1;d1.ll.rotation.z=.15;d1.lr.rotation.z=-.15;
+    const s2=Math.sin(t*2.4);d2.G.position.set(-.2+s2*.35,.17,Z+1.55);d2.G.rotation.y=PI*.75;d2.al.rotation.z=1.2+s2*.2;d2.ar.rotation.z=1.2-s2*.2;d2.ll.rotation.z=s2*.4;d2.lr.rotation.z=-s2*.4;
+    const up=S0(2.65,2.85,p)*(1-S0(5,6.2,p));mt.G.position.set(-1.9,.17+up*Math.abs(Math.sin(t*7))*.35,Z-1.5);mt.G.rotation.y=.35;mt.al.rotation.z=.3+up*2.5;mt.ar.rotation.z=.3+up*2.5;mt.ll.rotation.z=.12;mt.lr.rotation.z=-.12;
+    crowd(t,up);paint(up>.25?1:0);tex.offset.x=-t*.03;texIn.offset.x=t*.03;rh.material.opacity=.26+up*.3;rh.material.color.set(up>.25?or:'#9a6bff');
+    sp.forEach((m,i)=>{m.rotation.set(Math.sin(t*(.5+up*1.6)+i*1.7)*.28,0,Math.cos(t*(.4+up*1.3)+i*2.1)*.3);m.material.opacity=.07+up*.035});
+    for(let i=0;i<NC;i++){const[a,b,v,o,de]=cs[i],q=p-2.75-de,on=q>0&&q<4.2;dummy.position.set(a+Math.sin(q*2+o)*.25,on?6-q*v*1.55:-90,b+Math.cos(q*1.7+o)*.2);if(on&&dummy.position.y<.2)dummy.position.y=.2;dummy.rotation.set(q*4+o,o,q*3);dummy.scale.setScalar(on?1:.001);dummy.updateMatrix();cf.setMatrixAt(i,dummy.matrix)}cf.instanceMatrix.needsUpdate=true}},
 // observatory
 g=>{const k=rock(7,'#8c8792','#5b5663','#45414d'),L=new Kit(),w='#eeeae2';
   for(const[x,z,r]of[[-4.6,2.6,.9],[4.9,-2.6,.8],[-1.2,5.3,.6],[2.1,4.6,.42],[-5,-1.7,.5],[5.4,2.9,.5]]){k.tor(r,.13,'#a39eaa',x,.02,z,PI/2);k.cyl(r*.95,r*.95,.04,'#6c6773',x,.01,z,0,0,0,24)}
@@ -505,7 +565,7 @@ S.add(new T.HemisphereLight('#dfe6ff','#6a5a78',.62));const core=new T.PointLigh
 const key=new T.DirectionalLight('#fff4e2',1);key.castShadow=true;key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-10,right:10,top:11,bottom:-9,near:2,far:50});key.shadow.bias=-.0006;key.shadow.normalBias=.05;S.add(key,key.target);
 
 /* ---- camera path: stop 0 is the overview, 1..N the worlds, N+1 the overview again ---- */
-const mood=[['#04050c','#2a3566'],['#03131a','#1b7f8a'],['#1b0918','#d2566a'],['#01060a','#14495a'],['#0a0605','#7d3d24'],['#030b18','#3a78b4'],['#050304','#7a4526'],['#050507','#6b5334'],['#03140f','#2b9c80'],['#04051a','#3b54c8'],['#12061a','#b93c94'],['#04050c','#2a3566']].map(m=>m.map(c=>new T.Color(c)));
+const mood=[['#04050c','#2a3566'],['#03131a','#1b7f8a'],['#1b0918','#d2566a'],['#01060a','#14495a'],['#0a0605','#7d3d24'],['#030b18','#3a78b4'],['#050304','#7a4526'],['#0a0416','#5a35b0'],['#050507','#6b5334'],['#03140f','#2b9c80'],['#04051a','#3b54c8'],['#12061a','#b93c94'],['#04050c','#2a3566']].map(m=>m.map(c=>new T.Color(c)));
 let W,H,phone,near,far,dpr=Math.min(devicePixelRatio||1,2);
 const size=()=>{W=cv.clientWidth;H=cv.clientHeight;const vh=innerHeight;phone=W<=820;R.setPixelRatio(dpr);R.setSize(W,H,false);const v=Math.tan(18*PI/180),h=v*W/H;
   near=Math.max(7.6/(v*(phone?.5:.8)),7.5/(h*(phone?1:.56)));far=phone?Math.max(96,31/h):Math.max(107,45/(h*.62));
