@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Salman Ismaeel</title>
-<meta name="description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between eleven floating worlds and open each project.">
+<meta name="description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between twelve floating worlds and open each project.">
 <meta name="theme-color" content="#05060d">
 <meta property="og:title" content="Salman Ismaeel">
-<meta property="og:description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between eleven floating worlds and open each project.">
+<meta property="og:description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between twelve floating worlds and open each project.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://salmanoo0.github.io/">
 <meta property="og:image" content="https://salmanoo0.github.io/preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2305060d'/%3E%3Cpath d='M5 13h22l-5 6-4 1-3 7-3-6-4-2z' fill='%23ffd76a'/%3E%3Ccircle cx='21' cy='8' r='3' fill='%23ff9fe0'/%3E%3C/svg%3E">
-<meta name="claude:search" content="A 3D portfolio website set in space. Visitors scroll to fly between eleven floating islands, one for each website or game: a power yard, a desert wheelie, a submarine at sea, a night crew room above a hotel corridor, a rocket launch pad, a space station falling into a black hole, a basketball arena with a crowd, an observatory, a mountain lake, a galaxy book and a design studio. Each stop has direct buttons to the live site and its code, and a list of every link closes the page. The seven games open an overview screen with pictures, a description and controls. Dark, animated, works on phone and computer.">
+<meta name="claude:search" content="A 3D portfolio website set in space. Visitors scroll to fly between twelve floating islands, one for each website or game: a power yard, a desert wheelie, a submarine at sea, a night crew room above a hotel corridor, a rocket launch pad, a space station falling into a black hole, a basketball arena with a crowd, two neon rooftops with a fight on them, an observatory, a mountain lake, a galaxy book and a design studio. Each stop has direct buttons to the live site and its code, and a list of every link closes the page. The eight games open an overview screen with pictures, a description and controls. Dark, animated, works on phone and computer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Syne:wght@700&display=swap">
 <style>
@@ -126,6 +126,7 @@ const SITES=[
 {id:'maxq',c:'#8fd0ff',name:'Max Q',tag:'Windows, download coming soon',file:'Max-Q-Windows.zip',text:'A rocket builder and launch simulator made in Unreal Engine 5, with real numbers. Do the sums, build the rocket, launch it, land it again, and see if you were right.',go:[]},
 {id:'noprogress',c:'#ffb27a',name:'No Progress',tag:'Windows, download coming soon',file:'No-Progress-Windows.zip',text:'Eleven days alone on a white space station, 214 days from Earth. Do the work, climb outside on a rope, stay awake, and watch the clock back home run away from yours.',go:[]},
 {id:'buckets',c:'#c3a0ff',name:'Buckets',tag:'Windows, download coming soon',file:'Buckets-Windows.zip',text:'First person basketball, three against three. Start in the worst team on the street, learn to dunk, and finish in front of a full arena that screams when you score.',go:[]},
+{id:'airtime',c:'#ff6ec7',name:'Airtime',tag:'Windows, download coming soon',file:'Airtime-Windows.zip',text:'First person parkour and fighting, bright and very silly. Run along walls, dive kick people off rooftops, and throw whatever is lying around, toilets included.',go:[]},
 {id:'orbital',c:'#ffcf8a',name:'Orbital',text:'Explore planets, stars, galaxies and black holes, compare them, and try things out in the physics lab.',go:[['Open Orbital','https://space-stuff.netlify.app']]},
 {id:'studyspace',c:'#7be0b8',name:'Studyspace',text:'My semester 1 study guide for math and science, with notes, slides, models you can play with, and practice questions that track what you have mastered.',go:[['Start studying',PG+'study-guide/']]},
 {id:'universe',c:'#ffe3b8',name:'Studyspace Universe',text:'The same idea, rebuilt as a galaxy. Each subject is a galaxy, each lesson is a planet, and right answers light up its moons.',go:[['Enter the universe','https://studyuni-semester-one.netlify.app']]},
@@ -166,7 +167,12 @@ buckets:{lead:'You see it all through your own eyes: the ball in your hands, a d
 pics:['The 360, on the replay camera','The Big Bucket','What happens after a dunk','What you see','The TV camera at the side of the court','The ring screen, right after a basket','Harbour Hall, where the second league plays','The Yard, where you start','Your career, starting with the Rusty Rims','The Champions Cup, one win away'],
 facts:[['Runs on','Windows PC'],['Needs','A graphics card. Too heavy for old laptops'],['Players','One, with computer teammates'],['Made with','Unreal Engine 5'],['Status','Early version']],
 feats:[['Career','Start with the Rusty Rims in the Street League and climb four leagues. Reach the final and better teams call you.'],['Real shots','Every miss has a reason: bad timing, tired legs, a long way out, a hand in your face. After you let go it is only physics.'],['Nine dunks','Two hands, the hammer, a windmill, a 360, a front flip, all the way up to a 720. You need the legs for them first.'],['Get better','Money buys speed, jumping, shooting, stealing, ball handling and stamina.'],['Knockout cups','Eight teams, three rounds. Lose once and you go home.'],['The Big Bucket','A dark arena with a ring screen and a crowd that never sits down. Horns, flames and confetti when you score.'],['TV replays','Your threes and dunks come back from the side of the court, then in slow motion at the rim.'],['Look at the ball','You can only catch what you can see. Shout for it, but turn round.']],
-keys:[['W A S D','Move'],['Shift','Sprint'],['Hold left mouse','Shoot, let go in the green'],['Sprint and click','Dunk'],['Right mouse','Pass'],['F','Call for the ball'],['E','Steal'],['Space','Jump, block'],['V','See the last basket again']]}};
+keys:[['W A S D','Move'],['Shift','Sprint'],['Hold left mouse','Shoot, let go in the green'],['Sprint and click','Dunk'],['Right mouse','Pass'],['F','Call for the ball'],['E','Steal'],['Space','Jump, block'],['V','See the last basket again']]},
+airtime:{lead:'Run on walls, kick people off them. Every wave brings more of them, and everything you can lift is a weapon: guitars, cars, toilets, other people. The better it looks, the more it pays.',
+pics:['You are the boss, and everybody else is a hero','A home run with the guitar','Night Express, a fight on a moving train','A helicopter, on its way down','The Garden Gnome only moves when nobody looks','Catching a meteor','The bubble wrap gun','Midnight Docks','The last boss takes it to space','Your hideout, with everybody you beat on the wall'],
+facts:[['Runs on','Windows PC, nothing to install'],['Needs','A graphics card. Too heavy for old laptops'],['Players','One'],['Made with','Unreal Engine 5'],['Status','Early version'],['Contains','Cartoon fighting, guns and flashing']],
+feats:[['Move','Wall runs, ledge hangs, flips, dive kicks and a hook that pulls people to you.'],['Go superhuman','Fill the bar with good moves, then teleport, slam the ground and pick up cars.'],['Six places to fight','Rooftops, a building site, the docks, a basketball dome, a moving train and a tower that falls apart under you.'],['Things turn up','A helicopter, a bull you can ride, a meteor shower, a second gang. Very rarely, a garden gnome.'],['Dash, your rival','He remembers how you beat him last time, so try something else.'],['More modes','Look after Mr. Money, be the giant boss yourself, or play the daily run.'],['Dress up','20 outfits and more than 20 hats. They change how you look and nothing else.'],['Four levels','Easy is relaxed. Nightmare is not.']],
+keys:[['W A S D','Move'],['Shift','Run'],['Space','Jump, dodge, run along a wall'],['Mouse buttons','Punch, or hold both to grab'],['V','Kick'],['Q','Block and parry'],['C','Flip'],['R','Finisher'],['Middle mouse','Hook'],['X','Superhuman'],['F','Dance']]}};
 {
 const O=s=>`<button type="button" data-ov="${s.id}">Overview</button>`,A=(l,u)=>`<a href="${u}" target="_blank" rel="noopener">${l}</a>`,m=document.getElementById('main');
 const btn=s=>GAMES[s.id]?(s.go[0]?A(...s.go[0]):'')+O(s)+(s.go[2]?A(...s.go[2]):`<span>${s.tag}</span>`):s.go.map(g=>A(...g)).join('');
@@ -482,6 +488,58 @@ g=>{const k=rock(7,'#241a3d','#33254f','#1f1636'),L=new Kit(),pu='#4b2a8c',ye='#
     crowd(t,up);paint(up>.25?1:0);tex.offset.x=-t*.03;texIn.offset.x=t*.03;rh.material.opacity=.26+up*.3;rh.material.color.set(up>.25?or:'#9a6bff');
     sp.forEach((m,i)=>{m.rotation.set(Math.sin(t*(.5+up*1.6)+i*1.7)*.28,0,Math.cos(t*(.4+up*1.3)+i*2.1)*.3);m.material.opacity=.07+up*.035});
     for(let i=0;i<NC;i++){const[a,b,v,o,de]=cs[i],q=p-2.75-de,on=q>0&&q<4.2;dummy.position.set(a+Math.sin(q*2+o)*.25,on?6-q*v*1.55:-90,b+Math.cos(q*1.7+o)*.2);if(on&&dummy.position.y<.2)dummy.position.y=.2;dummy.rotation.set(q*4+o,o,q*3);dummy.scale.setScalar(on?1:.001);dummy.updateMatrix();cf.setMatrixAt(i,dummy.matrix)}cf.instanceMatrix.needsUpdate=true}},
+// neon rooftops: a wall run, a dive kick, and somebody who has to leave
+g=>{const keep=seed;seed=4242;const k=rock(7,'#3d2478','#2b1859','#1e1042'),L=new Kit(),pk='#ff5fc0',cy='#4fe3f5',ye='#ffd23f',or='#ff7a2f',bl='#2a2f9e',vi='#5a2fc2',S0=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)},mx=(a,b,q)=>a+(b-a)*q;
+  // the sun, with the stripes cut out of it
+  const sc=document.createElement('canvas');sc.width=sc.height=256;{const x=sc.getContext('2d'),q=x.createLinearGradient(0,0,0,256);q.addColorStop(0,'#ffe98a');q.addColorStop(1,'#ff7fb4');x.fillStyle=q;x.beginPath();x.arc(128,128,126,0,7);x.fill();x.globalCompositeOperation='destination-out';for(let i=0;i<5;i++)x.fillRect(0,142+i*23,256,4+i*3)}
+  const st=new T.CanvasTexture(sc);st.colorSpace=T.SRGBColorSpace;const sun=new T.Mesh(new T.PlaneGeometry(6.4,6.4),new T.MeshBasicMaterial({map:st,transparent:true,depthWrite:false}));sun.position.set(.4,6.1,-5.6);g.add(sun);halo(g,'#ff8ac0',13,.4,6,-5.8,.45);
+  // towers behind, then the two roofs
+  const lit=[pk,cy,ye],tower=(x,z,w,h,d,c)=>{k.box(w,h,d,c,x,h/2,z);for(let y=.6;y<h-.3;y+=.55)for(let q=-w/2+.35;q<w/2-.2;q+=.5)if(rnd()<.5)L.box(.26,.24,.04,lit[Math.floor(rnd()*3)],x+q,y,z+d/2+.01)};
+  tower(-5.1,-3.4,1.7,5.2,1.5,bl);tower(-2.9,-4.6,1.6,4.2,1.3,vi);tower(3.1,-4.7,1.7,4.6,1.3,bl);tower(5.2,-3,1.5,5.6,1.5,vi);
+  const roof=(x,z,w,h,d,c,e)=>{tower(x,z,w,h,d,c);k.box(w+.16,.14,d+.16,'#8d63d6',x,h+.02,z);for(const q of[-1,1]){L.box(w+.24,.07,.07,e,x,h+.1,z+q*(d/2+.09));L.box(.07,.07,d+.24,e,x+q*(w/2+.09),h+.1,z)}};
+  roof(-3.7,.3,3.5,3,3.2,'#3a2fae',cy);roof(3.7,.3,3.7,2.1,3.4,'#6a2fb8',pk);
+  // the wall between them, with arrows
+  k.box(3.7,2.3,.2,'#2f46e0',0,4,-1.75);k.bar([-1.5,0,-1.95],[-1.5,3,-1.95],.09,'#231546');k.bar([1.5,0,-1.95],[1.5,3,-1.95],.09,'#231546');for(const y of[2.85,5.15])L.box(3.85,.08,.26,cy,0,y,-1.75);for(const x of[-1.88,1.88])L.box(.08,2.38,.26,cy,x,4,-1.75);
+  for(let i=0;i<4;i++)for(const[a,b]of[[0,.36],[.14,.2],[.14,-.2],[0,-.36],[.28,0]])L.box(.15,.17,.03,pk,-1.25+i*.78+a,4+b,-1.63);
+  // things on the roofs and in the street
+  const loo=(x,y,z,r)=>{const m=(a,b)=>[x+a*Math.cos(r)+b*Math.sin(r),z-a*Math.sin(r)+b*Math.cos(r)],[a,b]=m(0,-.2),[c,d]=m(0,.12);k.box(.42,.46,.2,'#f4f2f8',a,y+.55,b,0,r);k.cyl(.23,.15,.34,'#f4f2f8',c,y+.18,d,0,0,0,18);k.tor(.2,.05,'#ffffff',c,y+.36,d,PI/2)};loo(4.9,2.18,-.7,-.5);loo(-.6,.02,4.7,.4);
+  k.box(.8,.55,.6,'#2fbf9b',-4.8,3.35,-.7);k.box(.5,.4,.5,or,-4.7,3.82,-.7,0,.3);
+  k.box(2.3,.42,1.05,pk,1.4,.48,3.6,0,.25);k.box(1.2,.4,.92,'#2a1546',1.35,.86,3.62,0,.25);k.box(1.05,.05,.94,pk,1.35,1.08,3.62,0,.25);for(const[a,b]of[[-.75,.5],[.75,.5],[-.75,-.5],[.75,-.5]]){const c=Math.cos(.25),q=Math.sin(.25);k.cyl(.25,.25,.16,'#17101f',1.4+a*c+b*q,.26,3.6-a*q+b*c,PI/2,0,-.25)}
+  // the garden gnome. it did not move, did it
+  const gn=new T.Group(),gk=new Kit();gk.cyl(.34,.44,.6,'#4a7fe0',0,.3,0,0,0,0,18);gk.ball(.3,'#f0b48c',0,.78,0);gk.add(new T.ConeGeometry(.3,.6,14),'#f6f2ff',0,.52,.17,PI,0,0,1,1,.6,true);gk.add(new T.ConeGeometry(.36,.85,18),'#e5324b',0,1.32,0,0,0,0,1,1,1,true);gk.ball(.08,'#e58a6a',0,.76,.3);for(const s of[-1,1])gk.ball(.045,'#1b1024',s*.11,.86,.26);gk.mesh(gn);gn.position.set(-3,.02,4.2);g.add(gn);
+  // crane, chain and wrecking ball
+  k.bar([-1.9,0,-3],[-1.9,7.3,-3],.13,ye);k.bar([-2.9,7.2,-3.2],[1.3,7.2,1.6],.1,ye);k.bar([-1.9,8,-3],[.9,7.2,1.1],.03,ye);k.bar([-1.9,7.2,-3],[-1.9,8,-3],.08,ye);
+  k.mesh(g);L.mesh(g,1);
+  const wb=new T.Group(),bk=new Kit(),bg=new Kit();bk.bar([0,0,0],[0,-4.1,0],.035,'#c9c2dd');bk.ball(.62,'#34264f',0,-4.6,0,1,1,1,2);for(let i=0;i<10;i++){const a=i*PI/5;bg.box(.2,.34,.06,or,Math.sin(a)*.6,-4.6,Math.cos(a)*.6,0,a)}for(const q of[-1,1])for(let i=0;i<6;i++){const a=i*PI/3;bk.ball(.08,'#7c6aa5',Math.sin(a)*.45,-4.6+q*.42,Math.cos(a)*.45)}bk.mesh(wb);bg.mesh(wb,1);wb.position.set(.9,7.15,1.15);g.add(wb);
+  // helicopter
+  const he=new T.Group(),hk=new Kit();hk.ball(.5,'#ff3d6e',0,0,0,1.35,.85,.8);hk.ball(.36,'#8fe9ff',.38,.08,0,1,.8,.85);hk.bar([-.5,.1,0],[-1.7,.3,0],.13,'#ff3d6e',.06);hk.box(.3,.5,.06,or,-1.7,.45,0);for(const s of[-1,1]){hk.bar([-.5,-.6,s*.32],[.6,-.6,s*.32],.03,'#2a1546');hk.bar([0,-.3,s*.2],[0,-.6,s*.32],.03,'#2a1546')}hk.cyl(.05,.05,.3,'#2a1546',0,.55,0);hk.mesh(he);const ro=new T.Group(),rk=new Kit();rk.box(2.9,.03,.15,'#2a1546',0,0,0);rk.box(.15,.03,2.9,'#2a1546',0,0,0);rk.mesh(ro);ro.position.y=.7;he.add(ro);he.scale.setScalar(.8);g.add(he);
+  // people face +x. limbs hang from the shoulder and the hip
+  const man=(top,leg,skin,hat)=>{const G=new T.Group(),B=new T.Group(),b=new Kit();b.bar([0,.7,0],[0,1.2,0],.17,top,.23);b.ball(.19,skin,0,1.5,0);hat(b);b.mesh(B);const part=(z,y,c,e,l,r)=>{const P=new T.Group(),q=new Kit();q.bar([0,0,0],[0,-l*.55,0],r,c);q.bar([0,-l*.55,0],[0,-l,0],r*.85,c);q.ball(r*1.35,e,.03,-l,0);q.mesh(P);P.position.set(0,y,z);B.add(P);return P};
+    const o={G,B,al:part(.27,1.16,top,'#1b1424',.6,.075),ar:part(-.27,1.16,top,'#1b1424',.6,.075),ll:part(.11,.72,leg,'#f4f2f8',.68,.095),lr:part(-.11,.72,leg,'#f4f2f8',.68,.095)};B.position.y=-.8;const M=new T.Group();M.add(B);M.position.y=.8;G.add(M);o.M=M;G.scale.setScalar(1.05);g.add(G);return o};
+  const me=man(ye,'#2c2450','#b97a55',b=>{b.cyl(.2,.2,.08,'#ff3d6e',0,1.56,0,0,0,0,18);b.bar([-.18,1.56,0],[-.5,1.46,.06],.035,'#ff3d6e',.02)}),he2=man('#35c46a','#23305e','#8a5636',b=>b.cone(.2,.4,or,0,1.8,0,14));
+  // the comic flash when it lands
+  const sh=new T.Shape();for(let i=0;i<20;i++){const a=i*PI/10,r=i%2?.55:1.25;i?sh.lineTo(Math.cos(a)*r,Math.sin(a)*r):sh.moveTo(r,0)}const pow=[['#ffffff',1],['#ffd23f',.72],['#ff5fc0',.42]].map(([c,s],i)=>{const m=new T.Mesh(new T.ShapeGeometry(sh),new T.MeshBasicMaterial({color:c,transparent:true,side:T.DoubleSide}));m.userData=s;m.position.set(3.55,3.35,.75+i*.03);g.add(m);return m});
+  const NB=70,cf=new T.InstancedMesh(new T.BoxGeometry(.13,.02,.09),new T.MeshBasicMaterial(),NB),cs=[],cc=new T.Color();for(let i=0;i<NB;i++){cs.push([rr(-1,1),rr(1.5,4.5),rr(-1,1),rnd()*6]);cf.setColorAt(i,cc.set([pk,cy,ye,or,'#ffffff'][i%5]))}cf.frustumCulled=false;g.add(cf);const tp=halo(g,cy,2.6,0,0,0,0);
+  seed=keep;
+  return t=>{const p=t%6.4,rn=Math.sin(t*13),z0=.45;let x,y,z=z0,rx=0,rz=0,sc=1,l=0,arms=0;
+    // run, along the wall, kick, dance, teleport back
+    if(p<1.1){x=mx(-5,-2.2,p/1.1);y=3.09;rz=-.18;l=rn}
+    else if(p<1.45){const q=(p-1.1)/.35;x=mx(-2.2,-1.45,q);y=mx(3.09,3.75,q)+Math.sin(q*PI)*.25;z=mx(z0,-1.5,q);rx=q*.75;l=.8}
+    else if(p<2.55){const q=(p-1.45)/1.1;x=mx(-1.45,1.45,q);y=3.75+Math.sin(q*PI)*.4;z=-1.5;rx=.75;rz=-.15;l=rn}
+    else if(p<3){const q=(p-2.55)/.45;x=mx(1.45,2.75,q);y=mx(3.75,2.55,q)+Math.sin(q*PI)*.5;z=mx(-1.5,z0,q);rx=.75*(1-q);rz=mx(0,1.15,S0(0,.6,q));l=9}
+    else{const q=S0(3,3.35,p);x=2.75;y=mx(2.55,2.19,q)+Math.max(0,Math.sin((p-3)/.4*PI)*(p<3.4?.35:0));rz=1.15*(1-q);l=8;arms=q}
+    const go=S0(5.5,5.75,p),back=S0(0,.2,p);sc=p>5.4?1-go:Math.max(.001,back);
+    me.G.position.set(x,y,z);me.G.rotation.set(rx,0,0);me.M.rotation.z=rz;me.G.scale.setScalar(Math.max(.001,1.05*sc));
+    if(l===9){me.ll.rotation.z=.35;me.lr.rotation.z=-.7;me.al.rotation.z=-.9;me.ar.rotation.z=-1.1}
+    else if(l===8){const d=Math.sin(t*9);me.ll.rotation.z=arms*d*.5;me.lr.rotation.z=-arms*d*.5;me.al.rotation.z=arms*(2.5+d*.5);me.ar.rotation.z=arms*(2.5-d*.5);me.G.position.y+=arms*Math.abs(d)*.12;me.G.rotation.y=arms*(d*.3-.9)}
+    else{me.ll.rotation.z=l;me.lr.rotation.z=-l;me.al.rotation.z=-l*.9;me.ar.rotation.z=l*.9}
+    const f=p>5.4?go*(1-S0(5.75,6.2,p)):(1-S0(0,.35,p));tp.position.set(p>5.4?2.75:-5,p>5.4?3:3.9,z0);tp.material.opacity=f;
+    // the other one
+    const h=he2,q=p-3;if(q>0&&p<5.2){h.G.position.set(3.75+q*3.6,2.19+q*4.6-q*q*2.9,z0+q*.5);h.M.rotation.z=-q*7;h.al.rotation.z=2+Math.sin(t*20);h.ar.rotation.z=-2+Math.sin(t*17);h.ll.rotation.z=Math.sin(t*15);h.lr.rotation.z=-Math.sin(t*18);h.G.scale.setScalar(Math.max(.001,1.05*(1-S0(1.3,1.9,q))))}
+    else{const d=p>=5.2?1-S0(5.2,5.8,p):0,w=Math.sin(t*3);h.G.position.set(3.75,2.19+d*5,z0);h.M.rotation.z=0;h.G.scale.setScalar(1.05);h.al.rotation.z=1.5+w*.15+d;h.ar.rotation.z=1.2-w*.15+d;h.ll.rotation.z=.15;h.lr.rotation.z=-.15}h.G.rotation.y=PI;
+    const b=S0(2.97,3.06,p)*(1-S0(3.2,3.5,p));pow.forEach(m=>{m.visible=b>.01;m.scale.setScalar(Math.max(.001,b*m.userData*1.25));m.rotation.z=.2});
+    for(let i=0;i<NB;i++){const[a,v,c,o]=cs[i],e=p-3,on=e>0&&e<2.2;dummy.position.set(3.4+a*e*1.6,on?Math.max(2.3,3.3+v*e-e*e*2.6):-90,z0+c*e*1.2);dummy.rotation.set(e*5+o,o,e*4);dummy.scale.setScalar(on?1-S0(1.7,2.2,e):.001);dummy.updateMatrix();cf.setMatrixAt(i,dummy.matrix)}cf.instanceMatrix.needsUpdate=true;
+    wb.rotation.z=Math.sin(t*1.25)*.34;wb.rotation.x=Math.cos(t*1.25)*.08;ro.rotation.y=t*17;const a=t*.32;he.position.set(Math.cos(a)*5.2,8+Math.sin(t*.9)*.25,-1.6+Math.sin(a)*2.6);he.rotation.set(0,-a-PI/2,-.12);gn.rotation.y=.35+Math.floor(t/9)*1.1}},
 // observatory
 g=>{const k=rock(7,'#8c8792','#5b5663','#45414d'),L=new Kit(),w='#eeeae2';
   for(const[x,z,r]of[[-4.6,2.6,.9],[4.9,-2.6,.8],[-1.2,5.3,.6],[2.1,4.6,.42],[-5,-1.7,.5],[5.4,2.9,.5]]){k.tor(r,.13,'#a39eaa',x,.02,z,PI/2);k.cyl(r*.95,r*.95,.04,'#6c6773',x,.01,z,0,0,0,24)}
@@ -565,7 +623,7 @@ S.add(new T.HemisphereLight('#dfe6ff','#6a5a78',.62));const core=new T.PointLigh
 const key=new T.DirectionalLight('#fff4e2',1);key.castShadow=true;key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-10,right:10,top:11,bottom:-9,near:2,far:50});key.shadow.bias=-.0006;key.shadow.normalBias=.05;S.add(key,key.target);
 
 /* ---- camera path: stop 0 is the overview, 1..N the worlds, N+1 the overview again ---- */
-const mood=[['#04050c','#2a3566'],['#03131a','#1b7f8a'],['#1b0918','#d2566a'],['#01060a','#14495a'],['#0a0605','#7d3d24'],['#030b18','#3a78b4'],['#050304','#7a4526'],['#0a0416','#5a35b0'],['#050507','#6b5334'],['#03140f','#2b9c80'],['#04051a','#3b54c8'],['#12061a','#b93c94'],['#04050c','#2a3566']].map(m=>m.map(c=>new T.Color(c)));
+const mood=[['#04050c','#2a3566'],['#03131a','#1b7f8a'],['#1b0918','#d2566a'],['#01060a','#14495a'],['#0a0605','#7d3d24'],['#030b18','#3a78b4'],['#050304','#7a4526'],['#0a0416','#5a35b0'],['#12041c','#d1478f'],['#050507','#6b5334'],['#03140f','#2b9c80'],['#04051a','#3b54c8'],['#12061a','#b93c94'],['#04050c','#2a3566']].map(m=>m.map(c=>new T.Color(c)));
 let W,H,phone,near,far,dpr=Math.min(devicePixelRatio||1,2);
 const size=()=>{W=cv.clientWidth;H=cv.clientHeight;const vh=innerHeight;phone=W<=820;R.setPixelRatio(dpr);R.setSize(W,H,false);const v=Math.tan(18*PI/180),h=v*W/H;
   near=Math.max(7.6/(v*(phone?.5:.8)),7.5/(h*(phone?1:.56)));far=phone?Math.max(96,31/h):Math.max(107,45/(h*.62));
