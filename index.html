@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Salman Ismaeel</title>
-<meta name="description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between thirteen floating worlds and open each project.">
+<meta name="description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between fourteen floating worlds and open each project.">
 <meta name="theme-color" content="#05060d">
 <meta property="og:title" content="Salman Ismaeel">
-<meta property="og:description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between thirteen floating worlds and open each project.">
+<meta property="og:description" content="Games, study tools and graphic design by Salman Ismaeel. Fly between fourteen floating worlds and open each project.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://salmanoo0.github.io/">
 <meta property="og:image" content="https://salmanoo0.github.io/preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2305060d'/%3E%3Cpath d='M5 13h22l-5 6-4 1-3 7-3-6-4-2z' fill='%23ffd76a'/%3E%3Ccircle cx='21' cy='8' r='3' fill='%23ff9fe0'/%3E%3C/svg%3E">
-<meta name="claude:search" content="A 3D portfolio website set in space. Visitors scroll to fly between thirteen floating islands, one for each website or game: a power yard, a desert wheelie, a submarine at sea, a night crew room above a hotel corridor, a rocket launch pad, a space station falling into a black hole, a basketball arena with a crowd, two neon rooftops with a fight on them, a small town at night with a prison behind it, an observatory, a mountain lake, a galaxy book and a design studio. Each stop has direct buttons to the live site and its code, and a list of every link closes the page. The nine games open an overview screen with pictures, a description and controls. Dark, animated, works on phone and computer.">
+<meta name="claude:search" content="A 3D portfolio website set in space. Visitors scroll to fly between fourteen floating islands, one for each website or game: a power yard, a desert wheelie, a submarine at sea, a night crew room above a hotel corridor, a rocket launch pad, a space station falling into a black hole, a basketball arena with a crowd, two neon rooftops with a fight on them, a small town at night with a prison behind it, a football ground with a packed stand, an observatory, a mountain lake, a galaxy book and a design studio. Each stop has direct buttons to the live site and its code, and a list of every link closes the page. The ten games open an overview screen with pictures, a description and controls. Dark, animated, works on phone and computer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Syne:wght@700&display=swap">
 <style>
@@ -128,6 +128,7 @@ const SITES=[
 {id:'buckets',c:'#c3a0ff',name:'Buckets',tag:'Windows, download coming soon',file:'Buckets-Windows.zip',text:'First person basketball, three against three. Start in the worst team on the street, learn to dunk, and finish in front of a full arena that screams when you score.',go:[]},
 {id:'airtime',c:'#ff6ec7',name:'Airtime',tag:'Windows, download coming soon',file:'Airtime-Windows.zip',text:'First person parkour and fighting, bright and very silly. Run along walls, dive kick people off rooftops, and throw whatever is lying around, toilets included.',go:[]},
 {id:'contact',c:'#ff7d6b',name:'Contact',tag:'Windows, download coming soon',file:'Contact-Windows.zip',text:'You have $60, an old car and empty pockets. Rob houses at night, sell what you find, stay ahead of the police, and break out of prison when you do not. For adults.',go:[]},
+{id:'nets',c:'#9be564',name:'Nets',tag:'Windows, early version',text:'First person football. Flick the ball past people with your mouse, bend it into the corner, and take a small club all the way up.',go:[]},
 {id:'orbital',c:'#ffcf8a',name:'Orbital',text:'Explore planets, stars, galaxies and black holes, compare them, and try things out in the physics lab.',go:[['Open Orbital','https://space-stuff.netlify.app']]},
 {id:'studyspace',c:'#7be0b8',name:'Studyspace',text:'My semester 1 study guide for math and science, with notes, slides, models you can play with, and practice questions that track what you have mastered.',go:[['Start studying',PG+'study-guide/']]},
 {id:'universe',c:'#ffe3b8',name:'Studyspace Universe',text:'The same idea, rebuilt as a galaxy. Each subject is a galaxy, each lesson is a planet, and right answers light up its moons.',go:[['Enter the universe','https://studyuni-semester-one.netlify.app']]},
@@ -178,7 +179,12 @@ contact:{lead:'A thief game with real weight behind it. Pick a house on a quiet 
 pics:['Your flat, your car, and the street at night','What you took, in your bag and your trunk','Driving out with the lights on','Hollis Motors, when you can afford something faster','The hotel, one of three places to raid','A hotel corridor','The police station','Prison. Priest sells things for cigarettes','Planning your own scene from above'],
 facts:[['Runs on','Windows PC'],['Needs','A graphics card. Too heavy for old laptops'],['Players','One'],['Made with','Unreal Engine 5 and Blender'],['Status','Early version, some things are rough'],['Contains','Blood, gore and shooting. For adults']],
 feats:[['Rob houses','Twelve houses that change with every new life. Pick the lock, search the drawers, and do not wake the people asleep.'],['Everything has a shape','Fit what you take into your pockets, your bag and the trunk of your car. Big things you carry out by hand.'],['Sell it','Take it to the thrift store, then spend the money on lockpicks, a mask, a gun or a better car.'],['The police','Alarms call them, and so do people who wake up. Hide, drive away, or put your hands up.'],['Prison','A timetable, gangs, trading with cigarettes, and a wall that is softer than it looks.'],['Raids','A house, a hotel and a hospital. Pick your guns, your way in and how hard it is.'],['Hands','Punch, kick, grab and throw. Bodies fall with real physics.'],['Make your own','Put people where you want them in the planner, then play it.']],
-keys:[['W A S D','Move or drive'],['F','Use, take, doors, get in the car'],['Tab','Your pockets and bag'],['Mouse buttons','Punch, hold both to grab. With a gun: shoot and aim'],['V','Kick'],['Z','Shout'],['L','Torch or car lights'],['Ctrl','Crouch'],['X','Give up']]}};
+keys:[['W A S D','Move or drive'],['F','Use, take, doors, get in the car'],['Tab','Your pockets and bag'],['Mouse buttons','Punch, hold both to grab. With a gun: shoot and aim'],['V','Kick'],['Z','Shout'],['L','Torch or car lights'],['Ctrl','Crouch'],['X','Give up']]},
+nets:{lead:'The ball sits at your feet and follows your eyes. Hold the right mouse button, flick it past a defender, then swing the mouse as you strike and watch it bend. Start in a cage with one friend, or lead a small club up to a ground called The Colossus.',
+pics:['The Colossus, the biggest ground there is','Eleven against eleven','The ball stays with you while you hold the right mouse button','A shot, just off your foot','A match in the cage','The menu'],
+facts:[['Runs on','Windows PC'],['Needs','A graphics card'],['Players','One, or two on two PCs'],['Made with','Unreal Engine 5'],['Status','Early version']],
+feats:[['Your mouse is your foot','There is no crosshair. How long you hold, where you look and how you flick decide the power, the height and the bend.'],['Beat your man','Small touches while you run, sharp cuts, a ball that stops dead, and a skill move to take it round him.'],['Career','Four divisions with eight clubs each. The top three go up, and three knockout cups wait for you.'],['Six grounds','Two cages, a park, two proper pitches, and The Colossus, with a full crowd.'],['Any size','One against one up to eleven against eleven, with a different number on each side if you like.'],['Play with a friend','One hosts and the other joins, on the same team or against each other. Computer players fill the gaps.'],['The whole match','Free kicks with a wall, corners, penalties, cards and shootouts.'],['Goal replays','Every goal comes back on the TV camera, high above the pitch.']],
+keys:[['W A S D','Move'],['Shift','Sprint'],['Hold right mouse','Keep the ball close, flick to dribble'],['Hold left mouse','Shoot, let go and swing'],['E','Pass, or tackle without the ball'],['F','Stop the ball, or call for it'],['Q','Skill move'],['C','Slide tackle'],['Space','Jump and header'],['X, V, Ctrl','Knuckleball, chip, low shot']]}};
 {
 const O=s=>`<button type="button" data-ov="${s.id}">Overview</button>`,A=(l,u)=>`<a href="${u}" target="_blank" rel="noopener">${l}</a>`,m=document.getElementById('main');
 const btn=s=>GAMES[s.id]?(s.go[0]?A(...s.go[0]):'')+O(s)+(s.go[2]?A(...s.go[2]):`<span>${s.tag}</span>`):s.go.map(g=>A(...g)).join('');
@@ -586,6 +592,69 @@ g=>{const k=rock(7,'#2c4a36','#3d3a45','#292733'),L=new Kit(),br='#8f4632',br2='
     // patrol car: slow red and blue, never a flash
     const p=(q-10.8)/4.6,on=p>0&&p<1,x=-6+p*12;cop.visible=on;if(on){cop.position.set(x,.07,2.85);cop.scale.setScalar(Math.max(.01,Math.min(1,(6-Math.abs(x))*1.3)));const f=.5+.5*Math.sin(t*4);red.material.opacity=.15+.55*f;blu.material.opacity=.7-.55*f}
     SB.rotation.y=Math.sin(t*.33)*.75;SB.rotation.x=Math.sin(t*.21)*.08}},
+// the big ground at night: one run, one bent shot, and two tiers that go mad
+g=>{const keep=seed;seed=4242;const k=rock(7,'#2b4a35','#4a4038','#352d29'),L=new Kit(),wh='#f4f7f2',or='#ff7a35',bl='#3f7fe0',dk='#141b22',gy='#39464f',lm='#9be564',skin=['#8a5636','#c98d62','#e8bd94','#5e3a26'],Z=1.75,GX=3.75,GH=2.05,GW=1.95;
+  // grass in stripes, white lines
+  for(let i=0;i<10;i++)k.box(1.02,.12,5.9,i%2?'#3f9a48':'#358a40',-4.6+i*1.02,.05,Z);
+  const ln=(w,d,x,z)=>k.box(w,.02,d,wh,x,.12,z);ln(8.55,.06,-.52,Z-2.75);ln(8.55,.06,-.52,Z+2.75);ln(.06,5.5,-4.8,Z);ln(.06,5.5,GX,Z);ln(.06,5.5,-1.9,Z);ln(.06,4.5,1.9,Z);ln(1.85,.06,2.82,Z-2.25);ln(1.85,.06,2.82,Z+2.25);
+  k.add(new T.TorusGeometry(.95,.03,6,44),wh,-1.9,.115,Z,PI/2);k.add(new T.CircleGeometry(.09,14),wh,-1.9,.125,Z,-PI/2);k.add(new T.CircleGeometry(.08,14),wh,2.5,.125,Z,-PI/2);
+  for(const z of[Z-2.75,Z+2.75]){k.bar([GX,.1,z],[GX,.85,z],.025,wh);k.box(.02,.2,.3,or,GX,.75,z+.16)}
+  // two tiers of seats, a roof with a line of light, boards along the front
+  const arc=(r,h,d,col,y,kit=k)=>{const n=28;for(let i=0;i<n;i++){const a=PI*(1.12+.76*(i+.5)/n);kit.box(PI*.76*r/n+.06,h,d,col,Math.cos(a)*r,y,Math.sin(a)*r,0,-a-PI/2)}};
+  const rows=[];for(let j=0;j<4;j++){const h=.4+j*.38;arc(4.75+j*.44,h,.46,j%2?'#26384a':'#2f4559',h/2);rows.push([4.75+j*.44,h])}arc(6.5,2.7,.3,dk,1.35);
+  for(let j=0;j<3;j++){const y=2.55+j*.42;arc(5.75+j*.42,.42,.44,j%2?'#2f4559':'#26384a',y-.21);rows.push([5.75+j*.42,y])}arc(5.53,.3,.06,lm,2.32,L);arc(6.95,4.7,.12,dk,2.35);
+  arc(6.35,.1,1.7,'#dfe6ea',4.75);arc(5.5,.12,.1,'#fffbe0',4.72,L);for(let i=0;i<8;i++){const a=PI*(1.12+.76*i/7);k.bar([Math.cos(a)*7,3.4,Math.sin(a)*7],[Math.cos(a)*5.6,4.7,Math.sin(a)*5.6],.05,gy)}
+  for(let i=0;i<9;i++)L.box(.9,.36,.06,[lm,'#39d5e8',or,wh][i%4],-4.1+i*.98,.32,Z-3.16);
+  // floodlights
+  for(const[x,z]of[[-6.1,-1.6],[6.1,-1.6]]){k.bar([x,0,z],[x*.98,6.6,z],.1,gy,.07);k.box(1.3,.85,.12,dk,x*.98,6.85,z,.25,x<0?.5:-.5);for(let i=0;i<8;i++){const q=(i%4-1.5)*.3,s=x<0?.5:-.5;L.ball(.11,'#fffbe8',x*.98+q*Math.cos(s)+Math.sin(s)*.09,6.68+(i>3?.36:0),z-q*Math.sin(s)+Math.cos(s)*.1)}halo(g,'#dff0ff',5,x*.98,6.85,z+.25,.6)}
+  // the goal
+  for(const z of[Z-GW,Z+GW]){k.bar([GX,.08,z],[GX,GH,z],.06,wh);k.bar([GX,GH,z],[GX+.55,GH,z],.025,wh);k.bar([GX+.55,GH,z],[GX+1.05,.1,z],.025,wh)}k.bar([GX,GH,Z-GW],[GX,GH,Z+GW],.06,wh);k.bar([GX+1.05,.1,Z-GW],[GX+1.05,.1,Z+GW],.025,wh);
+  k.mesh(g);L.mesh(g,1);
+  // its net: a grid of threads that a ball can push back
+  const NP=[],nx=y=>GX+1.05-.5*(y-.1)/(GH-.1),seg=(a,b)=>NP.push(...a,...b),A=20,B=9;
+  for(let i=0;i<=A;i++)for(let j=0;j<=B;j++){const y=.1+(GH-.1)*j/B,z=Z-GW+2*GW*i/A,y2=.1+(GH-.1)*(j+1)/B,z2=z+2*GW/A;if(j<B)seg([nx(y),y,z],[nx(y2),y2,z]);if(i<A)seg([nx(y),y,z],[nx(y),y,z2]);if(j<3){const x=GX+.55*j/3;if(i<A)seg([x,GH,z],[x,GH,z2]);seg([x,GH,z],[x+.55/3,GH,z])}}
+  for(const z of[Z-GW,Z+GW])for(let j=0;j<=B;j++){const y=.1+(GH-.1)*j/B;seg([GX,y,z],[nx(y),y,z]);if(j<B)for(let i=1;i<4;i++)seg([GX+(nx(y)-GX)*i/4,y,z],[GX+(nx(y+.2)-GX)*i/4,Math.min(GH,y+(GH-.1)/B),z])}
+  const n0=new Float32Array(NP),na=new T.BufferAttribute(n0.slice(),3),ng=new T.BufferGeometry();ng.setAttribute('position',na);const nm=new T.LineSegments(ng,new T.LineBasicMaterial({color:'#e8f0f4',transparent:true,opacity:.55}));nm.frustumCulled=false;g.add(nm);
+  // the big screen
+  const sc=document.createElement('canvas');sc.width=1024;sc.height=256;const x2=sc.getContext('2d'),tex=new T.CanvasTexture(sc);tex.colorSpace=T.SRGBColorSpace;let face=-1;
+  const paint=m=>{if(m===face)return;face=m;x2.fillStyle=m?or:'#0d1a14';x2.fillRect(0,0,1024,256);x2.fillStyle=m?'#1b0f06':lm;x2.font='800 '+(m?200:176)+'px Syne,system-ui,sans-serif';x2.textAlign='center';x2.textBaseline='middle';x2.fillText(m?'GOAL':'NETS',512,136);tex.needsUpdate=true};paint(0);document.fonts?.ready.then(()=>{const m=face;face=-1;paint(m)});
+  const sm=new T.Mesh(new T.PlaneGeometry(4.4,1.1),new T.MeshBasicMaterial({map:tex}));sm.position.set(0,5.75,-5.2);g.add(sm);const sk=new Kit();sk.box(4.6,1.3,.14,dk,0,5.75,-5.29);for(const x of[-1.6,1.6])sk.bar([x,4.7,-5.4],[x,5.2,-5.34],.06,gy);sk.mesh(g);const gl=halo(g,lm,8,0,5.7,-5.6,.2);
+  // the crowd
+  const pe=[];for(const[r,y]of rows){const n=Math.round(r*4.4);for(let i=0;i<n;i++)if(rnd()>.06){const a=PI*(1.13+.74*(i+.5)/n);pe.push([Math.cos(a)*r,y,Math.sin(a)*r,-a-PI/2,rnd()*7,rr(.8,1)])}}
+  const im=(ge,n)=>{const m=new T.InstancedMesh(ge,new T.MeshLambertMaterial(),n);m.frustumCulled=false;g.add(m);return m},bo=im(new T.BoxGeometry(.23,.38,.16),pe.length),he=im(new T.SphereGeometry(.1,8,6),pe.length),ar=im(new T.BoxGeometry(.055,.34,.055),pe.length*2),co=new T.Color();
+  pe.forEach((q,i)=>{co.set([or,'#ff9a5c',or,wh,'#c8502a',lm,bl][Math.floor(rnd()*7)]);bo.setColorAt(i,co);ar.setColorAt(i*2,co);ar.setColorAt(i*2+1,co);co.set(skin[i%4]);he.setColorAt(i,co)});
+  const crowd=(t,up)=>{const li=up>.3;pe.forEach(([x,y,z,ry,o,s],i)=>{const j=up*Math.abs(Math.sin(t*7+o))*.22+Math.abs(Math.sin(t*1.6+o))*.025;dummy.scale.setScalar(s);dummy.rotation.set(0,ry,0);dummy.position.set(x,y+.2+j,z);dummy.updateMatrix();bo.setMatrixAt(i,dummy.matrix);dummy.position.y+=.3*s;dummy.updateMatrix();he.setMatrixAt(i,dummy.matrix);for(const e of[0,1]){const w=e*2-1;dummy.position.set(x+Math.cos(ry)*w*.15*s,y+.2+j+(li?.27:0),z-Math.sin(ry)*w*.15*s);dummy.rotation.set(0,ry,w*(li?-.25:.18));dummy.updateMatrix();ar.setMatrixAt(i*2+e,dummy.matrix)}});for(const m of[bo,he,ar])m.instanceMatrix.needsUpdate=true};
+  // players look along +x. limbs swing from the shoulder and the hip, knees bend
+  const man=(shirt,short,s,sleeve=0)=>{const G=new T.Group(),q=new Kit(),J={},sk=skin[s],limb=(p,n,x,y,z,f)=>{const o=new T.Group(),u=new Kit();f(u);u.mesh(o);o.position.set(x,y,z);p.add(o);J[n]=o};
+    q.box(.27,.5,.42,shirt,0,1.1,0);q.box(.26,.2,.4,short,0,.78,0);q.box(.02,.24,.05,wh,-.14,1.14,0);q.cyl(.06,.07,.12,sk,0,1.4,0);q.ball(.145,sk,.01,1.57,0,1,1.15,1);q.ball(.15,'#1b1424',-.025,1.62,0,1,.95,1.02);q.mesh(G);
+    for(const[n,z]of[['al',-.27],['ar',.27]])limb(G,n,0,1.31,z,u=>{u.bar([0,0,0],[.02,-.28,0],.075,shirt,.065);u.bar([.02,-.28,0],[.1,-.56,0],.055,sleeve?shirt:sk,.045);u.ball(sleeve?.085:.06,sleeve?lm:sk,.11,-.61,0)});
+    for(const[n,z]of[['ll',-.12],['lr',.12]]){limb(G,n,0,.72,z,u=>{u.bar([0,0,0],[.02,-.2,0],.115,short,.105);u.bar([.02,-.18,0],[.02,-.34,0],.075,sk,.065)});limb(J[n],n+'k',.02,-.33,0,u=>{u.bar([0,0,0],[0,-.27,0],.068,shirt,.055);u.box(.26,.09,.12,dk,.05,-.32,0)})}
+    g.add(G);return{G,...J}};
+  const me=man(or,wh,1),d1=man(bl,dk,0),d2=man(bl,dk,3),mt=man(or,wh,3),kp=man('#ffd23f',dk,2,1);
+  const bk=new Kit(),ball=new T.Group();bk.ball(.16,'#ffffff',0,0,0);const ic=new T.IcosahedronGeometry(.128,0).attributes.position;for(let i=0;i<ic.count;i++)bk.ball(.05,'#1a2026',ic.getX(i),ic.getY(i),ic.getZ(i));bk.mesh(ball);g.add(ball);
+  const tr=Array.from({length:9},(_,i)=>halo(g,'#d8ff9a',.5-i*.035,0,0,0,0));
+  const S0=(a,b,q)=>{q=Math.min(1,Math.max(0,(q-a)/(b-a)));return q*q*(3-2*q)},mx2=(a,b,q)=>a+(b-a)*q,T0=8.5,K0=2.75,K1=3.5,P=V(0,0,0),HY=1.55,HZ=Z-1.35;
+  const legs=(m,w)=>{m.ll.rotation.z=w;m.lr.rotation.z=-w;m.llk.rotation.z=-Math.max(0,-w)*1.3-.08;m.lrk.rotation.z=-Math.max(0,w)*1.3-.08;m.al.rotation.z=-w*.8;m.ar.rotation.z=w*.8;m.al.rotation.x=m.ar.rotation.x=0};
+  const fly=(q,o)=>o.set(mx2(1.05,nx(HY)-.12,q),mx2(.28,HY,q)+Math.sin(q*PI)*.45,mx2(Z+.55,HZ,q)+Math.sin(q*PI)*.95);
+  const zig=x=>Z+.35+S0(-2.7,-1.7,x)*(1-S0(-1.2,.2,x))*.85;
+  seed=keep;
+  return t=>{const p=t%T0;
+    // him: run, go round one man, bend it in, slide off to the fans, walk back
+    let x,z,ry=0,w=0,y=0;if(p<2.6){x=mx2(-4.3,.65,p/2.6);z=zig(x);ry=-(zig(x+.15)-z)*4;w=Math.sin(t*11)*.95}else if(p<3.9){x=.65+S0(2.6,3.1,p)*.2;z=zig(.65)}else if(p<5.1){const q=(p-3.9)/1.2;x=mx2(.85,-.6,q);z=mx2(zig(.65),Z+2.1,q);ry=-PI*.8*S0(3.9,4.2,p);w=Math.sin(t*11)*.9}else if(p<6.4){x=-.6;z=Z+2.1;ry=mx2(-PI*.8,-PI*.5,S0(5.1,5.4,p));y=Math.abs(Math.sin((p-5.1)*4.83))*.42}else{const q=Math.min(1,(p-6.4)/1.9);x=mx2(-.6,-4.3,q);z=mx2(Z+2.1,zig(-4.3),q);ry=mx2(-PI*.5,-PI*.9,S0(6.4,6.7,p));ry=mx2(ry,-2*PI,S0(8,8.5,p));w=q<1?Math.sin(t*9)*.75:0}
+    legs(me,w);me.G.position.set(x,.1+y+(w?Math.abs(Math.sin(t*11))*.05:0),z);me.G.rotation.set(0,ry,p<2.6?-.15:0);
+    if(p>=2.6&&p<3.6){const b=S0(2.4,2.62,p)*(1-S0(2.66,2.8,p)),f=S0(2.66,2.84,p)*(1-S0(3.05,3.5,p));me.lr.rotation.z=-b*1.1+f*1.35;me.lrk.rotation.z=-b*1.3;me.ll.rotation.z=-.1*f;me.al.rotation.z=b*.9-f*.7;me.al.rotation.x=.5*(b+f);me.ar.rotation.z=-f*.6}
+    const joy=S0(3.75,4.1,p)*(1-S0(6.3,6.7,p));me.al.rotation.x=me.al.rotation.x*(1-joy)+joy*1.9;me.ar.rotation.x=me.ar.rotation.x*(1-joy)-joy*1.9;
+    // the ball
+    if(p<K0){const h=x+.42+Math.abs(Math.sin(p*5.4))*.28*(1-S0(2.4,2.6,p)),e=S0(2.3,2.7,p);ball.position.set(mx2(h,1.05,e),.27,mx2(zig(h)+.1,Z+.55,e));ball.rotation.z=-p*9}else if(p<K1){fly((p-K0)/(K1-K0),P);ball.position.copy(P);ball.rotation.y=p*24}else if(p<4.3){const q=(p-K1)/.8,h=1-Math.min(1,q/.62);ball.position.set(mx2(nx(HY)-.12,GX+.6,q),q<.62?mx2(.27,HY,1-(q/.62)**2):.27+Math.sin((q-.62)/.38*PI)*.18,HZ+q*.25)}else if(p<6.3)ball.position.set(GX+.6-S0(4.3,5.2,p)*.12,.27,HZ+.25);else{const q=Math.min(1,(p-6.3)/1.7),s=q*q*(3-2*q);ball.position.set(mx2(GX+.48,-3.88,s),.27+Math.sin(s*PI)*2.6,mx2(HZ+.25,zig(-3.88)+.1,s));ball.rotation.z=p*6}
+    tr.forEach((h,i)=>{const q=(p-K0-i*.035)/(K1-K0),on=q>0&&q<1;h.material.opacity=on?.5-i*.05:0;if(on)fly(q,h.position)});
+    const c=p-K1,bu=c>0&&c<2.2?Math.exp(-c*2.6)*Math.cos(c*11)*.42:0;if(bu||face>=0&&na.dirty){for(let i=0;i<n0.length;i+=3){const dy=n0[i+1]-HY,dz=n0[i+2]-HZ;na.array[i]=n0[i]+(n0[i]>GX+.5?bu*Math.exp(-(dy*dy+dz*dz)*1.3):0)}na.needsUpdate=true;na.dirty=!!bu}
+    // the man he goes round slides and misses, then sits there
+    const sl=S0(1,1.35,p)*(1-S0(5.4,6.2,p));legs(d1,Math.sin(t*3)*.12*(1-sl));d1.G.position.set(-1.35-sl*.55,.1-sl*.5,Z-.1+sl*.35);d1.G.rotation.set(0,PI-.35,sl*1.05);d1.ll.rotation.z+=sl*.55;d1.lr.rotation.z+=sl*.25;d1.al.rotation.z=-sl*1.2;
+    // one more in the box, a friend asking for the ball, and the keeper
+    const s2=Math.sin(t*2.4);legs(d2,s2*.35);const sad=S0(3.7,4.1,p)*(1-S0(6,6.6,p));d2.G.position.set(2.35,.1,Z+1.15+s2*.25*(1-sad));d2.G.rotation.y=PI+.2;d2.al.rotation.z=mx2(d2.al.rotation.z,2.7,sad);d2.ar.rotation.z=mx2(d2.ar.rotation.z,2.7,sad);
+    legs(mt,Math.sin(t*8)*.3*(1-joy));mt.G.position.set(.5,.1+joy*Math.abs(Math.sin(t*7))*.35,Z-1.75);mt.G.rotation.y=.15;mt.ar.rotation.z=2.4+Math.sin(t*6)*.2;mt.al.rotation.z=joy*2.6;
+    const dv=S0(2.95,3.45,p),gu=S0(4.9,5.7,p),D=dv*(1-gu),ft=Math.sin(t*3.2);legs(kp,ft*.12*(1-D));kp.G.position.set(GX-.35,.1+Math.sin(Math.min(1,Math.max(0,(p-2.95)/.75))*PI)*.55*(p<3.75?1:0)+D*.12,Z+ft*.18*(1-D)-D*.75);kp.G.rotation.set(-D*1.42,PI,0);kp.al.rotation.z=.7+D*2.2;kp.ar.rotation.z=.7+D*2.2;
+    const up=S0(3.5,3.65,p)*(1-S0(5.9,7,p));crowd(t,up);paint(p>K1+.05&&p<6.2?1:0);gl.material.color.set(face?or:lm);gl.material.opacity=.2+up*.25}},
 // observatory
 g=>{const k=rock(7,'#8c8792','#5b5663','#45414d'),L=new Kit(),w='#eeeae2';
   for(const[x,z,r]of[[-4.6,2.6,.9],[4.9,-2.6,.8],[-1.2,5.3,.6],[2.1,4.6,.42],[-5,-1.7,.5],[5.4,2.9,.5]]){k.tor(r,.13,'#a39eaa',x,.02,z,PI/2);k.cyl(r*.95,r*.95,.04,'#6c6773',x,.01,z,0,0,0,24)}
@@ -669,7 +738,7 @@ S.add(new T.HemisphereLight('#dfe6ff','#6a5a78',.62));const core=new T.PointLigh
 const key=new T.DirectionalLight('#fff4e2',1);key.castShadow=true;key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-10,right:10,top:11,bottom:-9,near:2,far:50});key.shadow.bias=-.0006;key.shadow.normalBias=.05;S.add(key,key.target);
 
 /* ---- camera path: stop 0 is the overview, 1..N the worlds, N+1 the overview again ---- */
-const mood=[['#04050c','#2a3566'],['#03131a','#1b7f8a'],['#1b0918','#d2566a'],['#01060a','#14495a'],['#0a0605','#7d3d24'],['#030b18','#3a78b4'],['#050304','#7a4526'],['#0a0416','#5a35b0'],['#12041c','#d1478f'],['#05060d','#46577f'],['#050507','#6b5334'],['#03140f','#2b9c80'],['#04051a','#3b54c8'],['#12061a','#b93c94'],['#04050c','#2a3566']].map(m=>m.map(c=>new T.Color(c)));
+const mood=[['#04050c','#2a3566'],['#03131a','#1b7f8a'],['#1b0918','#d2566a'],['#01060a','#14495a'],['#0a0605','#7d3d24'],['#030b18','#3a78b4'],['#050304','#7a4526'],['#0a0416','#5a35b0'],['#12041c','#d1478f'],['#05060d','#46577f'],['#03110a','#2f8f55'],['#050507','#6b5334'],['#03140f','#2b9c80'],['#04051a','#3b54c8'],['#12061a','#b93c94'],['#04050c','#2a3566']].map(m=>m.map(c=>new T.Color(c)));
 let W,H,phone,near,far,dpr=Math.min(devicePixelRatio||1,2);
 const size=()=>{W=cv.clientWidth;H=cv.clientHeight;const vh=innerHeight;phone=W<=820;R.setPixelRatio(dpr);R.setSize(W,H,false);const v=Math.tan(18*PI/180),h=v*W/H;
   near=Math.max(7.6/(v*(phone?.5:.8)),7.5/(h*(phone?1:.56)));far=phone?Math.max(104,34/h):Math.max(115,49/(h*.62));
